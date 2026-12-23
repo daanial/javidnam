@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelowar" format="2">
+  <advance width="471"/>
+  <unicode hex="FBB3"/>
+  <outline>
+    <contour>
+      <point x="270" y="-37" type="line"/>
+      <point x="377" y="100" type="line"/>
+      <point x="202" y="231" type="line"/>
+      <point x="95" y="94" type="line"/>
+      <point x="266" y="-34" type="line"/>
+    </contour>
+  </outline>
+</glyph>

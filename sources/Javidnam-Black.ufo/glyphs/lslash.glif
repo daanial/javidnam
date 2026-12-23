@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash" format="2">
+  <advance width="605"/>
+  <unicode hex="0142"/>
+  <outline>
+    <contour>
+      <point x="10" y="333" type="line"/>
+      <point x="157" y="407" type="line"/>
+      <point x="157" y="147" type="line"/>
+      <point x="133" y="141"/>
+      <point x="110" y="132"/>
+      <point x="90" y="123" type="curve" smooth="yes"/>
+      <point x="73" y="116" type="line"/>
+      <point x="60" y="-37" type="line"/>
+      <point x="541" y="-37" type="line"/>
+      <point x="553" y="121" type="line"/>
+      <point x="454" y="143" type="line"/>
+      <point x="454" y="546" type="line"/>
+      <point x="588" y="611" type="line"/>
+      <point x="601" y="822" type="line"/>
+      <point x="454" y="748" type="line"/>
+      <point x="454" y="1160" type="line"/>
+      <point x="336" y="1160" type="line"/>
+      <point x="336" y="1160" type="line"/>
+      <point x="243" y="1157"/>
+      <point x="159" y="1142"/>
+      <point x="84" y="1115" type="curve" smooth="yes"/>
+      <point x="66" y="1108" type="line"/>
+      <point x="55" y="984" type="line"/>
+      <point x="157" y="936" type="line"/>
+      <point x="157" y="609" type="line"/>
+      <point x="23" y="544" type="line"/>
+    </contour>
+  </outline>
+</glyph>

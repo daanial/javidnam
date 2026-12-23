@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minute" format="2">
+  <advance width="463"/>
+  <unicode hex="2032"/>
+  <outline>
+    <contour>
+      <point x="85" y="540" type="line"/>
+      <point x="236" y="540" type="line"/>
+      <point x="405" y="990" type="line"/>
+      <point x="405" y="1076" type="line"/>
+      <point x="379" y="1077" type="line" smooth="yes"/>
+      <point x="294" y="1081"/>
+      <point x="218" y="1079"/>
+      <point x="153" y="1072" type="curve" smooth="yes"/>
+      <point x="131" y="1069" type="line"/>
+      <point x="89" y="581" type="line"/>
+    </contour>
+  </outline>
+</glyph>

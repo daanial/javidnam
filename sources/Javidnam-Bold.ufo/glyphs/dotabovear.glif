@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotabovear" format="2">
+  <advance width="519"/>
+  <unicode hex="FBB2"/>
+  <outline>
+    <contour>
+      <point x="296" y="523" type="line"/>
+      <point x="415" y="676" type="line"/>
+      <point x="224" y="819" type="line"/>
+      <point x="103" y="666" type="line"/>
+      <point x="291" y="526" type="line"/>
+    </contour>
+  </outline>
+</glyph>

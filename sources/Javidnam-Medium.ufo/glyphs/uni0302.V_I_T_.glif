@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0302.VIT" format="2">
+  <outline>
+    <contour>
+      <point x="66" y="1129" type="line"/>
+      <point x="64" y="1130" type="line"/>
+      <point x="63" y="1130" type="line"/>
+      <point x="10" y="1134"/>
+      <point x="-26" y="1132"/>
+      <point x="-71" y="1125" type="curve"/>
+      <point x="-73" y="1125" type="line"/>
+      <point x="-269" y="879" type="line"/>
+      <point x="-203" y="824" type="line"/>
+      <point x="-6" y="981" type="line"/>
+      <point x="198" y="829" type="line"/>
+      <point x="265" y="888" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dagger" format="2">
+  <advance width="775"/>
+  <unicode hex="2020"/>
+  <outline>
+    <contour>
+      <point x="297" y="-9" type="line"/>
+      <point x="300" y="-9" type="line"/>
+      <point x="367" y="-14"/>
+      <point x="430" y="-12"/>
+      <point x="475" y="-3" type="curve"/>
+      <point x="477" y="-2" type="line"/>
+      <point x="477" y="40" type="line"/>
+      <point x="441" y="537" type="line"/>
+      <point x="663" y="502" type="line"/>
+      <point x="706" y="502" type="line"/>
+      <point x="706" y="505" type="line"/>
+      <point x="714" y="552"/>
+      <point x="715" y="611"/>
+      <point x="710" y="670" type="curve"/>
+      <point x="710" y="674" type="line"/>
+      <point x="663" y="674" type="line"/>
+      <point x="441" y="639" type="line"/>
+      <point x="477" y="920" type="line"/>
+      <point x="477" y="969" type="line"/>
+      <point x="475" y="969" type="line"/>
+      <point x="408" y="974"/>
+      <point x="347" y="972"/>
+      <point x="300" y="963" type="curve"/>
+      <point x="297" y="962" type="line"/>
+      <point x="297" y="920" type="line"/>
+      <point x="334" y="639" type="line"/>
+      <point x="112" y="674" type="line"/>
+      <point x="69" y="674" type="line"/>
+      <point x="68" y="671" type="line"/>
+      <point x="60" y="626"/>
+      <point x="59" y="565"/>
+      <point x="64" y="506" type="curve"/>
+      <point x="65" y="502" type="line"/>
+      <point x="112" y="502" type="line"/>
+      <point x="334" y="537" type="line"/>
+      <point x="297" y="40" type="line"/>
+    </contour>
+  </outline>
+</glyph>

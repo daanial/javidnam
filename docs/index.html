@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جاویدنام | Javidnam</title>
+<meta name="description" content="A Persian typeface in memory of the people killed in the uprisings in Iran in 2022 and 2026.">
+<style>
+@font-face{font-family:Javidnam;src:url(fonts/Javidnam-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Javidnam;src:url(fonts/Javidnam-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Javidnam;src:url(fonts/Javidnam-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Javidnam;src:url(fonts/Javidnam-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Javidnam;src:url(fonts/Javidnam-Black.woff2) format("woff2");font-weight:900;font-display:swap}
+:root{--bg:#f3f2ed;--ink:#131211;--soft:#5d5a54;--line:#d3d0c7}
+@media(prefers-color-scheme:dark){:root{--bg:#141312;--ink:#eeebe3;--soft:#a5a097;--line:#38352f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Javidnam,serif;font-size:1.3rem;line-height:1.85}
+main{max-width:62rem;margin:auto;padding:0 1.5rem}
+header{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:4rem 0}
+h1{font-size:clamp(4.2rem,17vw,12.5rem);font-weight:600;line-height:1.25;margin:0}
+.lead{font-size:clamp(1.4rem,3.2vw,2.1rem);line-height:1.75;max-width:24em;margin:1.5rem 0 0}
+[lang=en]{direction:ltr;text-align:left}
+.en{font-size:1.15rem;line-height:1.6;color:var(--soft);max-width:36em;margin:1.5rem auto 0 0}
+section{border-top:1px solid var(--line);padding:3.5rem 0}
+h2{font-size:1.9rem;font-weight:600;margin:0 0 1rem;line-height:1.5}
+label{color:var(--soft);font-size:1.1rem}
+.type{outline:none;font-size:clamp(2.2rem,7vw,4.6rem);line-height:1.5;font-weight:600;padding:.3rem 0;overflow-wrap:anywhere}
+.type:focus-visible{box-shadow:0 2px 0 var(--ink)}
+.w{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1rem}
+button{font:inherit;font-size:1.1rem;color:inherit;background:none;border:1px solid var(--line);padding:.2rem 1.1rem;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+a{color:inherit;text-underline-offset:.3em}
+footer{border-top:1px solid var(--line);padding:2.5rem 0 4rem;color:var(--soft);font-size:1.05rem}
+</style>
+</head>
+<body><main>
+<header>
+<h1>جاویدنام</h1>
+<p class="lead">این قلم به یاد کسانی است که در خیزش‌های ۱۴۰۱ و ۱۴۰۴ در ایران کشته شدند.</p>
+<p class="en" lang="en"><em style="font-style:normal">Javidnam</em> means one whose name lives on. This typeface is in memory of the people killed in the uprisings in Iran in 2022 and 2026.</p>
+</header>
+<section>
+<h2>نامی بنویسید</h2>
+<div class="w" role="group" aria-label="وزن قلم"><button data-w="400">نازک</button><button data-w="500">متوسط</button><button data-w="600" aria-pressed="true">نیمه‌سیاه</button><button data-w="700">سیاه</button><button data-w="900">بسیار سیاه</button></div>
+<div class="type" contenteditable="plaintext-only" role="textbox" aria-label="متن نمونه" spellcheck="false">نامشان جاویدان</div>
+<p class="en" lang="en">Click the line and write a name. Nothing you type leaves your browser.</p>
+</section>
+<section>
+<h2>دربارهٔ قلم</h2>
+<p>جاویدنام قلمی فارسی و عربی برای تیتر است، در پنج وزن، با الهام از خط نسخ. استفاده از آن برای همه آزاد و رایگان است.</p>
+<p class="en" lang="en">A Persian, Arabic and Kurdish headline typeface in five weights, rooted in naskh. It is based on Markazi Text by Borna Izadpanah, Florian Runge and Fiona Ross, and is free to use under the SIL Open Font License.</p>
+<p><a href="Javidnam.zip" download>دریافت قلم</a></p>
+</section>
+<footer lang="en">SIL Open Font License 1.1. Made with scripts and AI assistance, corrected by eye.</footer>
+</main>
+<script>
+const t=document.querySelector('.type'),b=[...document.querySelectorAll('button')];
+b.forEach(x=>{x.setAttribute('aria-pressed',x.dataset.w==='600');x.onclick=()=>{t.style.fontWeight=x.dataset.w;b.forEach(y=>y.setAttribute('aria-pressed',y===x))}});
+</script>
+</body></html>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotcenterar" format="2">
+  <advance width="519"/>
+  <outline>
+    <contour>
+      <point x="296" y="179" type="line"/>
+      <point x="415" y="332" type="line"/>
+      <point x="224" y="475" type="line"/>
+      <point x="103" y="322" type="line"/>
+      <point x="291" y="182" type="line"/>
+    </contour>
+  </outline>
+</glyph>

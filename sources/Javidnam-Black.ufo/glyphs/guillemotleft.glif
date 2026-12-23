@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotleft" format="2">
+  <advance width="898"/>
+  <unicode hex="00AB"/>
+  <outline>
+    <contour>
+      <point x="397" y="8" type="line"/>
+      <point x="526" y="108" type="line"/>
+      <point x="314" y="412" type="line"/>
+      <point x="526" y="715" type="line"/>
+      <point x="397" y="814" type="line"/>
+      <point x="54" y="478" type="line"/>
+      <point x="51" y="466" type="line" smooth="yes"/>
+      <point x="44" y="440"/>
+      <point x="43" y="406"/>
+      <point x="44" y="371" type="curve" smooth="yes"/>
+      <point x="44" y="353" type="line"/>
+      <point x="383" y="22" type="line"/>
+    </contour>
+    <contour>
+      <point x="739" y="8" type="line"/>
+      <point x="868" y="108" type="line"/>
+      <point x="656" y="412" type="line"/>
+      <point x="868" y="715" type="line"/>
+      <point x="739" y="814" type="line"/>
+      <point x="396" y="478" type="line"/>
+      <point x="393" y="466" type="line" smooth="yes"/>
+      <point x="386" y="440"/>
+      <point x="385" y="406"/>
+      <point x="386" y="371" type="curve" smooth="yes"/>
+      <point x="386" y="353" type="line"/>
+      <point x="725" y="22" type="line"/>
+    </contour>
+  </outline>
+</glyph>

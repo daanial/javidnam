@@ -1,0 +1,7 @@
+# Modifications and new drawings
+Danial Keshani (https://cubexic.com)
+
+# Original design: Markazi Text (https://github.com/BornaIz/markazitext)
+Borna Izadpanah
+Florian Runge
+Fiona Ross

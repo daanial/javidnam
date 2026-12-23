@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglright" format="2">
+  <advance width="556"/>
+  <unicode hex="203A"/>
+  <outline>
+    <contour>
+      <point x="160" y="814" type="line"/>
+      <point x="30" y="715" type="line"/>
+      <point x="243" y="412" type="line"/>
+      <point x="30" y="108" type="line"/>
+      <point x="160" y="8" type="line"/>
+      <point x="503" y="345" type="line"/>
+      <point x="505" y="357" type="line"/>
+      <point x="512" y="385"/>
+      <point x="516" y="419"/>
+      <point x="512" y="454" type="curve"/>
+      <point x="511" y="471" type="line"/>
+      <point x="174" y="800" type="line"/>
+    </contour>
+  </outline>
+</glyph>

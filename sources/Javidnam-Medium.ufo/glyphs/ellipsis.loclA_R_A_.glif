@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ellipsis.loclARA" format="2">
+  <advance width="1243"/>
+  <outline>
+    <contour>
+      <point x="111" y="-6" type="line"/>
+      <point x="314" y="-6" type="line"/>
+      <point x="314" y="218" type="line"/>
+      <point x="111" y="218" type="line"/>
+    </contour>
+    <contour>
+      <point x="520" y="-6" type="line"/>
+      <point x="723" y="-6" type="line"/>
+      <point x="723" y="218" type="line"/>
+      <point x="520" y="218" type="line"/>
+    </contour>
+    <contour>
+      <point x="929" y="-6" type="line"/>
+      <point x="1132" y="-6" type="line"/>
+      <point x="1132" y="218" type="line"/>
+      <point x="929" y="218" type="line"/>
+    </contour>
+  </outline>
+</glyph>

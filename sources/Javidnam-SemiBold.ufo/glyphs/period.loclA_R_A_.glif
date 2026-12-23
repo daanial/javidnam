@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period.loclARA" format="2">
+  <advance width="458"/>
+  <outline>
+    <contour>
+      <point x="113" y="-6" type="line"/>
+      <point x="345" y="-6" type="line"/>
+      <point x="345" y="247" type="line"/>
+      <point x="113" y="247" type="line"/>
+    </contour>
+  </outline>
+</glyph>

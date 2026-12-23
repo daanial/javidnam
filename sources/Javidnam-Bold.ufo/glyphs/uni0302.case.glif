@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0302.case" format="2">
+  <outline>
+    <contour>
+      <point x="84" y="1379" type="line"/>
+      <point x="81" y="1382" type="line"/>
+      <point x="78" y="1382" type="line"/>
+      <point x="23" y="1386"/>
+      <point x="-39" y="1384"/>
+      <point x="-86" y="1377" type="curve"/>
+      <point x="-89" y="1376" type="line"/>
+      <point x="-352" y="1118" type="line"/>
+      <point x="-259" y="1016" type="line"/>
+      <point x="-5" y="1167" type="line"/>
+      <point x="256" y="1024" type="line"/>
+      <point x="348" y="1129" type="line"/>
+    </contour>
+  </outline>
+</glyph>

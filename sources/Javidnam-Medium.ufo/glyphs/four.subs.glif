@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.subs" format="2">
+  <advance width="558"/>
+  <outline>
+    <contour>
+      <point x="10" y="-11" type="line"/>
+      <point x="283" y="-11" type="line"/>
+      <point x="283" y="-60" type="line"/>
+      <point x="263" y="-64"/>
+      <point x="240" y="-69"/>
+      <point x="224" y="-76" type="curve"/>
+      <point x="222" y="-77" type="line"/>
+      <point x="217" y="-140" type="line"/>
+      <point x="498" y="-140" type="line"/>
+      <point x="503" y="-76" type="line"/>
+      <point x="434" y="-64" type="line"/>
+      <point x="434" y="-11" type="line"/>
+      <point x="535" y="-11" type="line"/>
+      <point x="540" y="71" type="line"/>
+      <point x="434" y="71" type="line"/>
+      <point x="434" y="429" type="line"/>
+      <point x="296" y="429" type="line"/>
+      <point x="16" y="61" type="line"/>
+      <point x="10" y="-4" type="line"/>
+    </contour>
+    <contour>
+      <point x="126" y="71" type="line"/>
+      <point x="283" y="286" type="line"/>
+      <point x="283" y="71" type="line"/>
+    </contour>
+  </outline>
+</glyph>

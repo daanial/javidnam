@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twodotshorizontalabovear" format="2">
+  <advance width="655"/>
+  <unicode hex="FBB4"/>
+  <outline>
+    <contour>
+      <point x="497" y="535" type="line"/>
+      <point x="598" y="664" type="line"/>
+      <point x="433" y="787" type="line"/>
+      <point x="340" y="669" type="line"/>
+      <point x="183" y="787" type="line"/>
+      <point x="82" y="658" type="line"/>
+      <point x="242" y="538" type="line"/>
+      <point x="246" y="535" type="line"/>
+      <point x="338" y="653" type="line"/>
+      <point x="493" y="538" type="line"/>
+    </contour>
+  </outline>
+</glyph>

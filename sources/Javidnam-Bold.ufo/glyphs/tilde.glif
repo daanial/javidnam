@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tilde" format="2">
+  <advance width="824"/>
+  <unicode hex="02DC"/>
+  <outline>
+    <contour>
+      <point x="170" y="833" type="line"/>
+      <point x="178" y="827" type="line"/>
+      <point x="185" y="838" type="line" smooth="yes"/>
+      <point x="223" y="901"/>
+      <point x="259" y="932"/>
+      <point x="293" y="932" type="curve" smooth="yes"/>
+      <point x="313" y="932"/>
+      <point x="330" y="925"/>
+      <point x="343" y="912" type="curve" smooth="yes"/>
+      <point x="359" y="896"/>
+      <point x="378" y="880"/>
+      <point x="400" y="863" type="curve" smooth="yes"/>
+      <point x="423" y="846"/>
+      <point x="455" y="837"/>
+      <point x="495" y="837" type="curve" smooth="yes"/>
+      <point x="594" y="837"/>
+      <point x="673" y="908"/>
+      <point x="732" y="1049" type="curve" smooth="yes"/>
+      <point x="744" y="1078" type="line"/>
+      <point x="646" y="1142" type="line"/>
+      <point x="639" y="1131" type="line" smooth="yes"/>
+      <point x="601" y="1068"/>
+      <point x="565" y="1037"/>
+      <point x="531" y="1037" type="curve" smooth="yes"/>
+      <point x="511" y="1037"/>
+      <point x="494" y="1044"/>
+      <point x="481" y="1057" type="curve" smooth="yes"/>
+      <point x="465" y="1074"/>
+      <point x="446" y="1090"/>
+      <point x="424" y="1106" type="curve" smooth="yes"/>
+      <point x="401" y="1123"/>
+      <point x="370" y="1132"/>
+      <point x="329" y="1132" type="curve" smooth="yes"/>
+      <point x="230" y="1132"/>
+      <point x="151" y="1061"/>
+      <point x="92" y="920" type="curve" smooth="yes"/>
+      <point x="80" y="891" type="line"/>
+    </contour>
+  </outline>
+</glyph>

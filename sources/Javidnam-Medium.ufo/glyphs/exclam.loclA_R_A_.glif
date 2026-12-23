@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam.loclARA" format="2">
+  <advance width="429"/>
+  <outline>
+    <contour>
+      <point x="153" y="332" type="line"/>
+      <point x="285" y="332" type="line"/>
+      <point x="291" y="1120" type="line"/>
+      <point x="102" y="1031" type="line"/>
+      <point x="152" y="337" type="line"/>
+    </contour>
+    <contour>
+      <point x="121" y="-6" type="line"/>
+      <point x="320" y="-6" type="line"/>
+      <point x="320" y="214" type="line"/>
+      <point x="121" y="214" type="line"/>
+    </contour>
+  </outline>
+</glyph>

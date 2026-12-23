@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kgreenlandic" format="2">
+  <advance width="886"/>
+  <unicode hex="0138"/>
+  <outline>
+    <contour>
+      <point x="658" y="-4" type="line"/>
+      <point x="869" y="-4" type="line"/>
+      <point x="875" y="69" type="line"/>
+      <point x="804" y="86" type="line"/>
+      <point x="533" y="411" type="line"/>
+      <point x="748" y="645" type="line"/>
+      <point x="777" y="654"/>
+      <point x="809" y="664"/>
+      <point x="836" y="678" type="curve"/>
+      <point x="837" y="679" type="line"/>
+      <point x="843" y="750" type="line"/>
+      <point x="492" y="750" type="line"/>
+      <point x="486" y="677" type="line"/>
+      <point x="593" y="652" type="line"/>
+      <point x="398" y="432" type="line"/>
+      <point x="327" y="432" type="line"/>
+      <point x="327" y="759" type="line"/>
+      <point x="280" y="759" type="line"/>
+      <point x="280" y="759" type="line"/>
+      <point x="192" y="751"/>
+      <point x="113" y="732"/>
+      <point x="53" y="705" type="curve"/>
+      <point x="52" y="704" type="line"/>
+      <point x="47" y="656" type="line"/>
+      <point x="161" y="602" type="line"/>
+      <point x="161" y="97" type="line"/>
+      <point x="130" y="90"/>
+      <point x="98" y="79"/>
+      <point x="66" y="64" type="curve"/>
+      <point x="65" y="63" type="line"/>
+      <point x="59" y="-4" type="line"/>
+      <point x="420" y="-4" type="line"/>
+      <point x="426" y="67" type="line"/>
+      <point x="327" y="91" type="line"/>
+      <point x="327" y="328" type="line"/>
+      <point x="394" y="328" type="line"/>
+      <point x="657" y="-3" type="line"/>
+    </contour>
+  </outline>
+</glyph>

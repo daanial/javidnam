@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotsdownbelowar" format="2">
+  <advance width="694"/>
+  <unicode hex="FBB9"/>
+  <outline>
+    <contour>
+      <point x="255" y="93" type="line"/>
+      <point x="346" y="208" type="line"/>
+      <point x="497" y="96" type="line"/>
+      <point x="501" y="93" type="line"/>
+      <point x="600" y="219" type="line"/>
+      <point x="439" y="340" type="line"/>
+      <point x="348" y="224" type="line"/>
+      <point x="193" y="340" type="line"/>
+      <point x="94" y="213" type="line"/>
+      <point x="251" y="96" type="line"/>
+    </contour>
+    <contour>
+      <point x="418" y="-133" type="line"/>
+      <point x="517" y="-7" type="line"/>
+      <point x="356" y="114" type="line"/>
+      <point x="257" y="-13" type="line"/>
+      <point x="414" y="-130" type="line"/>
+    </contour>
+  </outline>
+</glyph>

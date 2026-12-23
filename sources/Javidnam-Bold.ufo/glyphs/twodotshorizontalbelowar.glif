@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twodotshorizontalbelowar" format="2">
+  <advance width="783"/>
+  <unicode hex="FBB5"/>
+  <outline>
+    <contour>
+      <point x="286" y="-34" type="line"/>
+      <point x="388" y="98" type="line"/>
+      <point x="562" y="-31" type="line"/>
+      <point x="567" y="-34" type="line"/>
+      <point x="679" y="111" type="line"/>
+      <point x="499" y="246" type="line"/>
+      <point x="395" y="114" type="line"/>
+      <point x="218" y="246" type="line"/>
+      <point x="103" y="101" type="line"/>
+      <point x="281" y="-31" type="line"/>
+    </contour>
+  </outline>
+</glyph>

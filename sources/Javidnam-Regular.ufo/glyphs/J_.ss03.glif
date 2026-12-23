@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="J.ss03" format="2">
+  <advance width="489"/>
+  <outline>
+    <contour>
+      <point x="450" y="994" type="line"/>
+      <point x="39" y="994" type="line"/>
+      <point x="33" y="921" type="line"/>
+      <point x="173" y="895" type="line"/>
+      <point x="173" y="150" type="line" smooth="yes"/>
+      <point x="173" y="-13"/>
+      <point x="149" y="-112"/>
+      <point x="90" y="-182" type="curve" smooth="yes"/>
+      <point x="58" y="-221" type="line"/>
+      <point x="118" y="-266" type="line"/>
+      <point x="119" y="-266" type="line"/>
+      <point x="225" y="-222"/>
+      <point x="298" y="-140"/>
+      <point x="326" y="-40" type="curve" smooth="yes"/>
+      <point x="340" y="11"/>
+      <point x="347" y="86"/>
+      <point x="347" y="185" type="curve" smooth="yes"/>
+      <point x="347" y="889" type="line"/>
+      <point x="384" y="899"/>
+      <point x="416" y="910"/>
+      <point x="442" y="922" type="curve" smooth="yes"/>
+      <point x="444" y="923" type="line"/>
+      <point x="449" y="990" type="line"/>
+    </contour>
+  </outline>
+</glyph>
