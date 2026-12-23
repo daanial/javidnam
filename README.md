@@ -1,8 +1,27 @@
-# Javidnam جاویدنام
+# Javidnam جاویدنام · free Persian font (فونت فارسی رایگان)
+
+![Javidnam, a free Persian headline font in five weights](docs/specimen.png)
+
+**[Try it in your browser](https://daanial.github.io/javidnam/)** · **[Download the fonts](https://daanial.github.io/javidnam/Javidnam.zip)**
 
 *Javidnam* means one whose name lives on. This typeface is dedicated to the people killed in the uprisings in Iran in 2022 and 2026.
 
-A Persian, Arabic and Kurdish headline typeface in five weights, by Danial Keshani (cubexic.com).
+A free, open-source Persian (Farsi), Arabic and Kurdish headline typeface in five weights, for posters, book covers, mastheads and titles. Free for personal and commercial use.
+
+If you like it, please give the repository a ⭐. It helps others find it.
+
+<div dir="rtl">
+
+## فارسی
+
+جاویدنام یک فونت (قلم) فارسی رایگان و متن‌باز برای تیتر، پوستر و جلد کتاب است، در پنج وزن، با پشتیبانی از فارسی، عربی و کردی. استفادهٔ شخصی و تجاری از آن آزاد است.
+
+طراح: [دانیال کشانی](https://danialkeshani.com) · با همکاری [کیوبکس](https://cubexic.com) · انتشار: دی ماه ۱۴۰۵
+
+</div>
+
+## Credits
+Designed by [Danial Keshani](https://danialkeshani.com) with [Cubexic](https://cubexic.com). Published December 2026.
 Based on [Markazi Text](https://github.com/BornaIz/markazitext) by Borna Izadpanah, Florian Runge and Fiona Ross.
 
 ## What differs from Markazi Text
@@ -15,6 +34,7 @@ Based on [Markazi Text](https://github.com/BornaIz/markazitext) by Borna Izadpan
 - A top stroke on ک گ that flows into the leg in one curve
 - Short forms of ر ز ژ و that appear before letters they would collide with
 - Measured spacing after ر ز ژ و د ذ ا آ لا
+- Sharper teeth on س ش, longer and sharper tails on ر ز و, and a pointed end on د ذ
 - Heavier weights, and vowel marks combined with shadda that attach correctly
 
 The changes were made with Python scripts and AI assistance, then converted once to the UFO files here.
@@ -30,7 +50,7 @@ Letter shapes are the glyphs. Spacing and joining rules are in `features.fea` in
     python build.py
 
 ## Website
-`docs/` holds the dedication page, ready for GitHub Pages (Settings, Pages, branch `main`, folder `/docs`).
+`docs/` holds the website, served by GitHub Pages from branch `main`, folder `/docs`.
 
 ## License
 SIL Open Font License 1.1, see OFL.txt.
