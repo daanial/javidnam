@@ -42,16 +42,16 @@
       <point x="287" y="19"/>
     </contour>
     <contour>
-      <point x="463" y="950" type="line"/>
-      <point x="565" y="1082" type="line"/>
-      <point x="739" y="953" type="line"/>
-      <point x="744" y="950" type="line"/>
-      <point x="856" y="1095" type="line"/>
-      <point x="675" y="1230" type="line"/>
-      <point x="571" y="1098" type="line"/>
-      <point x="394" y="1230" type="line"/>
-      <point x="280" y="1085" type="line"/>
-      <point x="458" y="953" type="line"/>
+      <point x="463" y="1029" type="line"/>
+      <point x="565" y="1161" type="line"/>
+      <point x="739" y="1032" type="line"/>
+      <point x="744" y="1029" type="line"/>
+      <point x="856" y="1174" type="line"/>
+      <point x="675" y="1309" type="line"/>
+      <point x="571" y="1177" type="line"/>
+      <point x="394" y="1309" type="line"/>
+      <point x="280" y="1164" type="line"/>
+      <point x="458" y="1032" type="line"/>
     </contour>
     <contour>
       <point x="563" y="514" type="curve"/>

@@ -82,16 +82,16 @@
       <point x="679" y="24" type="line"/>
     </contour>
     <contour>
-      <point x="1528" y="693" type="line"/>
-      <point x="1628" y="822" type="line"/>
-      <point x="1465" y="945" type="line"/>
-      <point x="1371" y="827" type="line"/>
-      <point x="1214" y="945" type="line"/>
-      <point x="1112" y="816" type="line"/>
-      <point x="1272" y="696" type="line"/>
-      <point x="1277" y="693" type="line"/>
-      <point x="1369" y="811" type="line"/>
-      <point x="1523" y="696" type="line"/>
+      <point x="1528" y="755" type="line"/>
+      <point x="1628" y="884" type="line"/>
+      <point x="1465" y="1007" type="line"/>
+      <point x="1371" y="889" type="line"/>
+      <point x="1214" y="1007" type="line"/>
+      <point x="1112" y="878" type="line"/>
+      <point x="1272" y="758" type="line"/>
+      <point x="1277" y="755" type="line"/>
+      <point x="1369" y="873" type="line"/>
+      <point x="1523" y="758" type="line"/>
     </contour>
   </outline>
 </glyph>

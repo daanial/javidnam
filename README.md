@@ -34,6 +34,10 @@ body{font-family:Javidnam,sans-serif}
 ```
 Weights: Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700. Light is optimized for smaller screens and small text on digital displays.
 
+For long paragraphs use Regular at 16px or more with a line height of about 1.8. Medium suits labels, buttons and short emphasis.
+
+**Upgrading from a version before 23 December 2026:** the letters are now 20% larger at the same font size. To keep an old layout, divide its font sizes by 1.2.
+
 وزن نازک برای صفحه‌نمایش‌های کوچک و متن‌های ریز دیجیتال بهینه شده است.
 
 ## Use it in a mobile app
@@ -57,6 +61,7 @@ The OFL allows you to ship the fonts inside your app. Include `OFL.txt` with it.
 - Short forms of ر ز ژ و that appear before letters they would collide with
 - Measured spacing after ر ز ژ و د ذ ا آ لا
 - Teeth on س ش and ب ت ن ی drawn as pen strokes: a nib cut on top, round cups between them, and a crisp point underneath
+- Letters 20% larger in their em, wider word spaces in the text weights, and more room between dots and teeth, for small text on phones
 - Unjoined neighbours never touch: a minimum gap is measured for each pair of letters
 - Longer and sharper tails on ر ز و, and a pointed end on د ذ
 - Heavier weights, and vowel marks combined with shadda that attach correctly
