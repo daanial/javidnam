@@ -1,12 +1,12 @@
 # Javidnam جاویدنام · free Persian font (فونت فارسی رایگان)
 
-![Javidnam, a free Persian headline font in five weights](docs/specimen.png)
+![Javidnam, a free Persian headline font in four weights](docs/specimen.png)
 
 **[Try it in your browser](https://daanial.github.io/javidnam/)** · **[Download the fonts](https://daanial.github.io/javidnam/Javidnam.zip)**
 
 *Javidnam* means one whose name lives on. This typeface is dedicated to the people killed in the uprisings in Iran in 2022 and 2026.
 
-A free, open-source Persian (Farsi), Arabic and Kurdish typeface in five weights for websites, mobile apps and print: interfaces, headlines, posters and book covers. Free for personal and commercial use.
+A free, open-source Persian (Farsi), Arabic and Kurdish typeface in four weights for websites, mobile apps and print: interfaces, headlines, posters and book covers. Free for personal and commercial use.
 
 If you like it, please give the repository a ⭐. It helps others find it.
 
@@ -14,7 +14,7 @@ If you like it, please give the repository a ⭐. It helps others find it.
 
 ## فارسی
 
-جاویدنام یک فونت (قلم) فارسی رایگان و متن‌باز برای وب‌سایت، اپلیکیشن موبایل، تیتر، پوستر و جلد کتاب است، در پنج وزن، با پشتیبانی از فارسی، عربی و کردی. استفادهٔ شخصی و تجاری از آن آزاد است.
+جاویدنام یک فونت (قلم) فارسی رایگان و متن‌باز برای وب‌سایت، اپلیکیشن موبایل، تیتر، پوستر و جلد کتاب است، در چهار وزن، با پشتیبانی از فارسی، عربی و کردی. استفادهٔ شخصی و تجاری از آن آزاد است.
 
 طراح: [دانیال کشانی](https://danialkeshani.com) · با همکاری [کیوبکس](https://cubexic.com) · انتشار: دی ماه ۱۴۰۵
 
@@ -32,7 +32,7 @@ Copy the files from `fonts/webfonts/` into your project.
 @font-face{font-family:Javidnam;src:url(Javidnam-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 body{font-family:Javidnam,sans-serif}
 ```
-Weights: Regular 400, Medium 500, SemiBold 600, Bold 700, Black 900.
+Weights: Regular 400, Medium 500, SemiBold 600, Bold 700.
 
 ## Use it in a mobile app
 Take the files from `fonts/ttf/`.
@@ -61,7 +61,7 @@ The changes were made with Python scripts and AI assistance, then converted once
 From now on the UFO files are the source.
 
 ## Edit
-`sources/` holds one UFO per weight. UFO is an open format that most font editors can open or import.
+`sources/` holds one UFO per weight. Black is kept there but not built or released until it is repaired. UFO is an open format that most font editors can open or import.
 Letter shapes are the glyphs. Spacing and joining rules are in `features.fea` inside each UFO.
 
 ## Build

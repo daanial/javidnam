@@ -5,6 +5,7 @@ from fontTools.ttLib.tables import ttProgram
 here = os.path.dirname(os.path.abspath(__file__))
 for d in ("fonts/ttf", "fonts/webfonts"): os.makedirs(os.path.join(here, d), exist_ok=True)
 for ufo in sorted(glob.glob(os.path.join(here, "sources", "*.ufo"))):
+    if ufo.endswith("-Black.ufo"): continue  # not released until its drawing is fixed
     name = os.path.basename(ufo)[:-4]; ttf = os.path.join(here, "fonts/ttf", name + ".ttf")
     subprocess.run([sys.executable, "-m", "fontmake", "-u", ufo, "-o", "ttf", "--output-path", ttf, "--no-production-names", "--verbose", "ERROR"], check=True)
     f = TTFont(ttf)
