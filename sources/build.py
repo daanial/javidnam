@@ -8,6 +8,7 @@ from fontTools.ttLib.scaleUpem import scale_upem
 from fontTools.varLib import instancer
 here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repository root
 for d in ("fonts/ttf", "fonts/woff", "fonts/webfonts"): os.makedirs(os.path.join(here, d), exist_ok=True)
+SCALE = 1.2   # the drawings are small in their em; this brings text sizes in line with common Arabic UI fonts
 WEIGHTS = {"Light": 300, "Regular": 400, "Medium": 500, "SemiBold": 600, "Bold": 700}
 # codepoints that always stay with the Arabic font: Arabic blocks, spaces, joiners, bidi controls, dotted circle
 ARABIC = [(0x20, 0x20), (0xA0, 0xA0), (0x600, 0x6FF), (0x750, 0x77F), (0x8A0, 0x8FF), (0x2000, 0x200F),
@@ -72,6 +73,7 @@ for ufo in sorted(glob.glob(os.path.join(here, "sources", "*.ufo"))):
     subprocess.run([sys.executable, "-m", "fontmake", "-u", ufo, "-o", "ttf", "--output-path", ttf, "--no-production-names", "--verbose", "ERROR"], check=True)
     swap_latin(ttf, WEIGHTS[name.split("-")[1]])
     f = TTFont(ttf)
+    upm = f["head"].unitsPerEm; scale_upem(f, round(upm * SCALE)); f["head"].unitsPerEm = upm   # same shapes, larger at every font size
     # unhinted fonts: smooth rendering at all sizes, plus dropout control
     f["prep"] = p = newTable("prep"); p.program = ttProgram.Program()
     p.program.fromAssembly(["PUSHW[]", "511", "SCANCTRL[]", "PUSHB[]", "4", "SCANTYPE[]"])
