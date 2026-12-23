@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>جاویدنام | Javidnam</title>
+<meta property="og:title" content="جاویدنام | Javidnam"><meta property="og:image" content="https://daanial.github.io/javidnam/tulips.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A Persian typeface in memory of the people killed in the uprisings in Iran in 2022 and 2026.">
 <style>
 @font-face{font-family:Javidnam;src:url(fonts/Javidnam-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -10,11 +11,10 @@
 @font-face{font-family:Javidnam;src:url(fonts/Javidnam-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:Javidnam;src:url(fonts/Javidnam-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Javidnam;src:url(fonts/Javidnam-Black.woff2) format("woff2");font-weight:900;font-display:swap}
-:root{--bg:#f3f2ed;--ink:#131211;--soft:#5d5a54;--line:#d3d0c7}
-@media(prefers-color-scheme:dark){:root{--bg:#141312;--ink:#eeebe3;--soft:#a5a097;--line:#38352f}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Javidnam,serif;font-size:1.3rem;line-height:1.85}
-main{max-width:62rem;margin:auto;padding:0 1.5rem}
-header{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:4rem 0}
+:root{--bg:#e7e2d4;--ink:#171412;--soft:#5f594f;--line:#cfc8b8;--red:#9e1b17;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Javidnam,serif;font-size:1.3rem;font-weight:500;line-height:1.85}
+body{overflow-x:clip}main{max-width:62rem;margin:auto;padding:0 1.5rem}
+header{display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(3rem,9vh,6rem) 0 0}
 h1{font-size:clamp(4.2rem,17vw,12.5rem);font-weight:600;line-height:1.25;margin:0}
 .lead{font-size:clamp(1.4rem,3.2vw,2.1rem);line-height:1.75;max-width:24em;margin:1.5rem 0 0}
 [lang=en]{direction:ltr;text-align:left}
@@ -33,9 +33,19 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 4rem;color:var(--soft);
 .demo h3{font-size:clamp(2.8rem,9vw,6rem);font-weight:700;line-height:1.4;margin:0}
 .demo .sub{font-size:clamp(1.5rem,4vw,2.4rem);font-weight:500;margin:0 0 2rem}
 .demo h4{font-size:1.8rem;font-weight:700;margin:2.5rem 0 .3rem}
-.demo p{margin:.4rem 0;max-width:36em}
+.demo p{font-weight:400;margin:.4rem 0;max-width:36em}
 .demo .big{font-size:clamp(1.8rem,5vw,3.2rem);font-weight:600;line-height:1.65;border-block:1px solid var(--line);padding:1.5rem 0;margin:2.5rem 0;max-width:none}
 .demo small{display:block;color:var(--soft);font-size:.95rem}
+.en{text-wrap:pretty}
+.lead{font-weight:600;text-wrap:balance}
+header .en{text-align:center;margin-inline:auto}
+.get{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;padding:.5rem 2.2rem;margin-top:2rem}
+.get:hover{background:var(--red)}
+.art{display:block;width:100vw;max-width:110rem;height:auto;margin:1rem calc(50% - min(50vw,55rem)) 0;-webkit-mask-image:linear-gradient(transparent,#000 35%,#000);mask-image:linear-gradient(transparent,#000 35%,#000)}
+header+section{border-top:2px solid var(--red)}
+h2,.demo h4{color:var(--red)}
+button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+::selection{background:var(--red);color:#fff}
 </style>
 </head>
 <body><main>
@@ -43,10 +53,12 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 4rem;color:var(--soft);
 <h1>جاویدنام</h1>
 <p class="lead">این قلم به یاد کسانی است که در خیزش‌های ۱۴۰۱ و ۱۴۰۴ در ایران کشته شدند.</p>
 <p class="en" lang="en"><em style="font-style:normal">Javidnam</em> means one whose name lives on. This typeface is in memory of the people killed in the uprisings in Iran in 2022 and 2026.</p>
+<a class="get" href="Javidnam.zip" download>دریافت قلم</a>
+<img class="art" src="tulips.jpg" width="2000" height="589" alt="نقاشی چند لالهٔ سرخ، یکی سرخم‌کرده">
 </header>
 <section>
 <h2>نامی بنویسید</h2>
-<div class="w" role="group" aria-label="وزن قلم"><button data-w="400">نازک</button><button data-w="500">متوسط</button><button data-w="600" aria-pressed="true">نیمه‌سیاه</button><button data-w="700">سیاه</button></div>
+<div class="w" role="group" aria-label="وزن قلم"><button data-w="400">معمولی</button><button data-w="500">متوسط</button><button data-w="600" aria-pressed="true">نیمه‌سیاه</button><button data-w="700">سیاه</button></div>
 <div class="type" contenteditable="plaintext-only" role="textbox" aria-label="متن نمونه" spellcheck="false">نامشان جاویدان</div>
 <p class="en" lang="en">Click the line and write a name. Nothing you type leaves your browser.</p>
 </section>
@@ -79,7 +91,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 4rem;color:var(--soft);
 <h2>دربارهٔ قلم</h2>
 <p>جاویدنام قلمی فارسی و عربی برای تیتر است، در پنج وزن، با الهام از خط نسخ. استفاده از آن برای همه آزاد و رایگان است.</p>
 <p class="en" lang="en">A Persian, Arabic and Kurdish headline typeface in five weights, rooted in naskh. It is based on Markazi Text by Borna Izadpanah, Florian Runge and Fiona Ross, and is free to use under the SIL Open Font License.</p>
-<p><a href="Javidnam.zip" download>دریافت قلم</a></p>
+<p><a class="get" href="Javidnam.zip" download>دریافت قلم</a></p>
 </section>
 <footer lang="en">SIL Open Font License 1.1. Made with scripts and AI assistance, corrected by eye.</footer>
 </main>

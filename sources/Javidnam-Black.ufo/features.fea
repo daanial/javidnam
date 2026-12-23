@@ -8995,6 +8995,38 @@ lookup yeh_close {
     pos uniFEEE.short uni0649 <-30 0 -30 0>;
 } yeh_close;
 
+lookup tail_space {
+    lookupflag IgnoreMarks;
+    pos uni0624 space <45 0 45 0>;
+    pos uni0631 space <45 0 45 0>;
+    pos uni0631.short space <45 0 45 0>;
+    pos uni0632 space <45 0 45 0>;
+    pos uni0632.short space <45 0 45 0>;
+    pos uni0648 space <45 0 45 0>;
+    pos uni0648.short space <45 0 45 0>;
+    pos uni0691 space <45 0 45 0>;
+    pos uni0695 space <45 0 45 0>;
+    pos uni0695.fina space <45 0 45 0>;
+    pos uni0695.fina.short space <45 0 45 0>;
+    pos uni0695.short space <45 0 45 0>;
+    pos uni0698 space <45 0 45 0>;
+    pos uni0698.short space <45 0 45 0>;
+    pos uni06C6 space <45 0 45 0>;
+    pos uni06C6.fina space <45 0 45 0>;
+    pos uni06C6.fina.short space <45 0 45 0>;
+    pos uni06C6.short space <45 0 45 0>;
+    pos uniFB8B space <45 0 45 0>;
+    pos uniFB8B.short space <45 0 45 0>;
+    pos uniFB8D space <45 0 45 0>;
+    pos uniFE86 space <45 0 45 0>;
+    pos uniFEAE space <45 0 45 0>;
+    pos uniFEAE.short space <45 0 45 0>;
+    pos uniFEB0 space <45 0 45 0>;
+    pos uniFEB0.short space <45 0 45 0>;
+    pos uniFEEE space <45 0 45 0>;
+    pos uniFEEE.short space <45 0 45 0>;
+} tail_space;
+
 feature kern {
     script DFLT;
     language dflt;
@@ -9005,6 +9037,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     script arab;
     language dflt;
     lookup gpos_00;
@@ -9015,6 +9048,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language ARA exclude_dflt;
     lookup gpos_00;
     lookup gpos_02;
@@ -9024,6 +9058,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language URD exclude_dflt;
     lookup gpos_00;
     lookup gpos_02;
@@ -9033,6 +9068,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     script latn;
     language dflt;
     lookup gpos_00;
@@ -9043,6 +9079,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language AZE exclude_dflt;
     lookup gpos_00;
     lookup gpos_01;
@@ -9052,6 +9089,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language CAT exclude_dflt;
     lookup gpos_00;
     lookup gpos_01;
@@ -9061,6 +9099,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language CRT exclude_dflt;
     lookup gpos_00;
     lookup gpos_01;
@@ -9070,6 +9109,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language KAZ exclude_dflt;
     lookup gpos_00;
     lookup gpos_01;
@@ -9079,6 +9119,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language MOL exclude_dflt;
     lookup gpos_00;
     lookup gpos_01;
@@ -9088,6 +9129,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language NLD exclude_dflt;
     lookup gpos_00;
     lookup gpos_01;
@@ -9097,6 +9139,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language ROM exclude_dflt;
     lookup gpos_00;
     lookup gpos_01;
@@ -9106,6 +9149,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language TAT exclude_dflt;
     lookup gpos_00;
     lookup gpos_01;
@@ -9115,6 +9159,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
     language TRK exclude_dflt;
     lookup gpos_00;
     lookup gpos_01;
@@ -9124,6 +9169,7 @@ feature kern {
     lookup gpos_13;
     lookup kern_ar;
     lookup yeh_close;
+    lookup tail_space;
 } kern;
 
 feature mark {
