@@ -22,7 +22,7 @@ If you like it, please give the repository a ⭐. It helps others find it.
 
 ## Credits
 Designed by [Danial Keshani](https://danialkeshani.com) with [Cubexic](https://cubexic.com). Published December 2026.
-Based on [Markazi Text](https://github.com/BornaIz/markazitext) by Borna Izadpanah, Florian Runge and Fiona Ross.
+Based on [Markazi Text](https://github.com/BornaIz/markazitext) by Borna Izadpanah, Florian Runge and Fiona Ross. Latin letters and figures are from [Inter](https://github.com/rsms/inter) (OFL), merged in by `build.py`.
 
 ## Use it on the web
 Copy the files from `fonts/webfonts/` into your project.
