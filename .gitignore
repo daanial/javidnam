@@ -3,3 +3,5 @@ __pycache__/
 venv/
 *.zip
 !docs/Javidnam.zip
+.check/
+fontbakery-report.md

@@ -1,5 +1,5 @@
 """Builds every font in fonts/ from the UFO files in sources/. Run: python build.py"""
-import glob, os, subprocess, sys, tempfile
+import copy, glob, os, subprocess, sys, tempfile
 from fontTools.ttLib import TTFont, newTable
 from fontTools.ttLib.tables import ttProgram
 from fontTools import subset
@@ -16,6 +16,25 @@ ARABIC = [(0x20, 0x20), (0xA0, 0xA0), (0x600, 0x6FF), (0x750, 0x77F), (0x8A0, 0x
 def only(font, unicodes, **extra):
     o = subset.Options(layout_features="*", notdef_outline=True, glyph_names=True, name_IDs="*", name_languages="*", **extra)
     s = subset.Subsetter(o); s.populate(unicodes=unicodes); s.subset(font)
+
+def anchor_dotted_circle(font):
+    """Inter's accents must also attach to our dotted circle: give it the anchors of 'o', centred on the circle."""
+    cmap, glyf = font.getBestCmap(), font["glyf"]
+    dc = cmap[0x25CC]
+    middle = lambda g: (glyf[g].xMin + glyf[g].xMax) // 2
+    for lookup in font["GPOS"].table.LookupList.Lookup:
+        for st in lookup.SubTable:
+            st = getattr(st, "ExtSubTable", st)
+            if type(st).__name__ != "MarkBasePos": continue
+            bases = st.BaseCoverage.glyphs
+            o = next((cmap[ord(c)] for c in "oce" if cmap[ord(c)] in bases), None)   # cedilla has no anchor on o
+            if o is None or dc in bases: continue
+            rec = copy.deepcopy(st.BaseArray.BaseRecord[bases.index(o)])
+            for a in rec.BaseAnchor:
+                if a: a.XCoordinate += middle(dc) - middle(o)
+            pairs = sorted(zip(bases + [dc], st.BaseArray.BaseRecord + [rec]), key=lambda p: font.getGlyphID(p[0]))
+            st.BaseCoverage.glyphs = [g for g, _ in pairs]
+            st.BaseArray.BaseRecord = [r for _, r in pairs]; st.BaseArray.BaseCount = len(pairs)
 
 def swap_latin(path, weight):
     """Replace every non-Arabic character that Inter has with Inter's drawing of it."""
@@ -40,6 +59,10 @@ def swap_latin(path, weight):
     for r in merged["name"].names:
         if r.nameID == 0 and "Inter Project" not in r.toUnicode():
             r.string = r.toUnicode() + " Latin glyphs copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)"
+    merged["head"].fontRevision = ours["head"].fontRevision   # the merger takes Inter's higher number
+    anchor_dotted_circle(merged)
+    for r in merged["name"].names:
+        if r.nameID in (13, 14): r.string = r.toUnicode().replace("http://scripts.sil.org/OFL", "https://openfontlicense.org")
     merged.save(path)
     print("  Latin from Inter:", len(latin), "characters")
 
