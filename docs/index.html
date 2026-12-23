@@ -33,9 +33,9 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var
 button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 a{color:inherit;text-underline-offset:.3em}
 footer{border-top:1px solid var(--line);padding:2.5rem 0 4rem;color:var(--soft);font-size:1.05rem}
-.demo h3{font-size:clamp(2.8rem,9vw,6rem);font-weight:700;line-height:1.4;margin:0}
+.demo h3{font-size:clamp(2.8rem,9vw,6rem);font-weight:600;line-height:1.4;margin:0}
 .demo .sub{font-size:clamp(1.5rem,4vw,2.4rem);font-weight:500;margin:0 0 2rem}
-.demo h4{font-size:1.8rem;font-weight:700;margin:2.5rem 0 .3rem}
+.demo h4{font-size:1.8rem;font-weight:600;margin:2.5rem 0 .3rem}
 .demo p{font-weight:400;margin:.4rem 0;max-width:36em}
 .demo .big{font-size:clamp(1.8rem,5vw,3.2rem);font-weight:600;line-height:1.65;border-block:1px solid var(--line);padding:1.5rem 0;margin:2.5rem 0;max-width:none}
 .demo small{display:block;color:var(--soft);font-size:.95rem}
@@ -51,6 +51,19 @@ header+section{border-top:2px solid var(--red)}
 h2,.demo h4{color:var(--red)}
 button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 ::selection{background:var(--red);color:#fff}
+.heads>div{display:flex;flex-direction:column;border-bottom:1px solid var(--line);padding:1.1rem 0}
+.heads b{line-height:1.35;text-wrap:balance}
+.heads small{color:var(--soft);font-size:.95rem}
+.heads .h1{font-size:clamp(3rem,10.5vw,8rem);font-weight:600}
+.heads .h2{font-size:clamp(2.4rem,7vw,5.2rem);font-weight:500}
+.heads .h3{font-size:clamp(2rem,5vw,3.6rem);font-weight:600}
+.heads .h4{font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:500}
+.heads .h5{font-size:1.6rem;font-weight:600}
+.heads>.covers{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem;margin-top:2rem;border:0;padding:0}
+.cover{display:flex;flex-direction:column;justify-content:space-between;gap:2rem;aspect-ratio:3/4;padding:2rem 1.5rem;background:var(--red);color:#f4efe2;text-align:center;line-height:1.35}
+.cover b{font-size:clamp(4rem,15vw,5rem);font-weight:600}
+.cover span{font-size:1.5rem;font-weight:500}
+.cover.ink{background:var(--ink)}.cover.paper{background:#fffdf8;color:var(--ink);border:1px solid var(--line)}
 .light{font-weight:300}
 .screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem;margin-top:2rem}
 .card{background:#fffdf8;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem}
@@ -71,6 +84,20 @@ button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#f
 <a class="get" href="Javidnam.zip" download>دریافت قلم</a>
 <img class="art" src="tulips.jpg" width="2000" height="589" alt="نقاشی چند لالهٔ سرخ، یکی سرخم‌کرده">
 </header>
+<section class="heads">
+<h2>برای تیتر ساخته شده</h2>
+<p class="en" lang="en">Javidnam is at its best in headlines: SemiBold (600) and Medium (500) at display sizes.</p>
+<div><b class="h1">بهار در راه است</b><small>نیمه‌پررنگ ۶۰۰</small></div>
+<div><b class="h2">شهری که با کتاب بیدار شد</b><small>متوسط ۵۰۰</small></div>
+<div><b class="h3">گفت‌وگو با آموزگاران فردا</b><small>نیمه‌پررنگ ۶۰۰</small></div>
+<div><b class="h4">نمایشگاه خوشنویسی و طراحی حروف، از شنبه در تبریز</b><small>متوسط ۵۰۰</small></div>
+<div><b class="h5">راهنمای کوتاه انتخاب قلم برای پوستر، جلد کتاب و صفحهٔ نخست روزنامه</b><small>نیمه‌پررنگ ۶۰۰</small></div>
+<div class="covers">
+<article class="cover"><span>داستان بلند</span><b>باغ‌های<br>خاموش</b><span>نشر لاله</span></article>
+<article class="cover paper"><span>ماهنامهٔ فرهنگ و هنر</span><b>روشنایی</b><span>ویژهٔ مدرسه‌های نو</span></article>
+<article class="cover ink"><span>شب شعر</span><b>آواز<br>آزادی</b><span>پنجشنبه، ساعت ۱۹</span></article>
+</div>
+</section>
 <section>
 <h2>قلم را بیازمایید</h2>
 <div class="w" role="group" aria-label="وزن قلم"><button data-w="300">نازک</button><button data-w="400">معمولی</button><button data-w="500">متوسط</button><button data-w="600" aria-pressed="true">نیمه‌پررنگ</button><button data-w="700">پررنگ</button></div>
@@ -105,7 +132,7 @@ button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#f
 </div>
 </section>
 <section class="demo">
-<small>وزن ۷۰۰، تیتر بزرگ</small>
+<small>وزن ۶۰۰، تیتر بزرگ</small>
 <h3>میرزا حسن رشدیه</h3>
 <small>وزن ۵۰۰، زیرتیتر</small>
 <p class="sub">پیشگام مدرسه‌های نوین در ایران</p>
