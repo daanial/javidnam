@@ -43,14 +43,14 @@
       <point x="103" y="-291"/>
       <point x="-25" y="-331" type="curve" smooth="yes"/>
       <point x="-31" y="-333" type="line"/>
-      <point x="31" y="-485" type="line"/>
-      <point x="34" y="-484" type="line" smooth="yes"/>
-      <point x="129" y="-457"/>
-      <point x="221" y="-417"/>
-      <point x="297" y="-365" type="curve"/>
-      <point x="297" y="-365" type="line"/>
-      <point x="297" y="-365" type="line"/>
-      <point x="407" y="-284"/>
+      <point x="3" y="-417" type="line"/>
+      <point x="6" y="-416" type="line" smooth="yes"/>
+      <point x="111" y="-413"/>
+      <point x="210" y="-391"/>
+      <point x="291" y="-350" type="curve"/>
+      <point x="291" y="-350" type="line"/>
+      <point x="291" y="-350" type="line"/>
+      <point x="405" y="-280"/>
       <point x="500" y="-157"/>
       <point x="520" y="-20" type="curve"/>
     </contour>
