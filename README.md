@@ -6,7 +6,7 @@
 
 *Javidnam* means one whose name lives on. This typeface is dedicated to the people killed in the uprisings in Iran in 2022 and 2026.
 
-A free, open-source Persian (Farsi), Arabic and Kurdish headline typeface in five weights, for posters, book covers, mastheads and titles. Free for personal and commercial use.
+A free, open-source Persian (Farsi), Arabic and Kurdish typeface in five weights for websites, mobile apps and print: interfaces, headlines, posters and book covers. Free for personal and commercial use.
 
 If you like it, please give the repository a ⭐. It helps others find it.
 
@@ -14,7 +14,7 @@ If you like it, please give the repository a ⭐. It helps others find it.
 
 ## فارسی
 
-جاویدنام یک فونت (قلم) فارسی رایگان و متن‌باز برای تیتر، پوستر و جلد کتاب است، در پنج وزن، با پشتیبانی از فارسی، عربی و کردی. استفادهٔ شخصی و تجاری از آن آزاد است.
+جاویدنام یک فونت (قلم) فارسی رایگان و متن‌باز برای وب‌سایت، اپلیکیشن موبایل، تیتر، پوستر و جلد کتاب است، در پنج وزن، با پشتیبانی از فارسی، عربی و کردی. استفادهٔ شخصی و تجاری از آن آزاد است.
 
 طراح: [دانیال کشانی](https://danialkeshani.com) · با همکاری [کیوبکس](https://cubexic.com) · انتشار: دی ماه ۱۴۰۵
 
@@ -23,6 +23,26 @@ If you like it, please give the repository a ⭐. It helps others find it.
 ## Credits
 Designed by [Danial Keshani](https://danialkeshani.com) with [Cubexic](https://cubexic.com). Published December 2026.
 Based on [Markazi Text](https://github.com/BornaIz/markazitext) by Borna Izadpanah, Florian Runge and Fiona Ross.
+
+## Use it on the web
+Copy the files from `fonts/webfonts/` into your project.
+
+```css
+@font-face{font-family:Javidnam;src:url(Javidnam-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Javidnam;src:url(Javidnam-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+body{font-family:Javidnam,sans-serif}
+```
+Weights: Regular 400, Medium 500, SemiBold 600, Bold 700, Black 900.
+
+## Use it in a mobile app
+Take the files from `fonts/ttf/`.
+
+- **iOS:** add them to the app target, list the file names under `UIAppFonts` in `Info.plist`, then use names such as `Javidnam-Regular`.
+- **Android:** put them in `res/font/` with lowercase names (`javidnam_regular.ttf`) and use `@font/javidnam_regular`.
+- **Flutter:** list them under `fonts:` in `pubspec.yaml`.
+- **React Native:** put them in your assets folder and link them, or load them with `expo-font`.
+
+The OFL allows you to ship the fonts inside your app. Include `OFL.txt` with it.
 
 ## What differs from Markazi Text
 - Upright Arabic skeleton
