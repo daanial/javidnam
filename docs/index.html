@@ -44,7 +44,8 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 4rem;color:var(--soft);
 header .en{text-align:center;margin-inline:auto}
 .get{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;padding:.5rem 2.2rem;margin-top:2rem}
 .get:hover{background:var(--red)}
-.art{display:block;width:100vw;max-width:110rem;height:auto;margin:1rem calc(50% - min(50vw,55rem)) 0;-webkit-mask-image:linear-gradient(transparent,#000 35%,#000);mask-image:linear-gradient(transparent,#000 35%,#000)}
+.art{display:block;width:100vw;max-width:110rem;height:auto;margin:calc(-1 * min(9vw,10rem)) calc(50% - min(50vw,55rem)) 0;position:relative;z-index:-1;-webkit-mask-image:linear-gradient(transparent,#000 35%,#000);mask-image:linear-gradient(transparent,#000 35%,#000)}
+header{isolation:isolate}
 header+section{border-top:2px solid var(--red)}
 h2,.demo h4{color:var(--red)}
 button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
