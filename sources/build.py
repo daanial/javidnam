@@ -1,4 +1,4 @@
-"""Builds every font in fonts/ from the UFO files in sources/. Run: python build.py"""
+"""Builds every font in fonts/ from the UFO files in sources/. Run: sh sources/build.sh"""
 import copy, glob, os, subprocess, sys, tempfile
 from fontTools.ttLib import TTFont, newTable
 from fontTools.ttLib.tables import ttProgram
@@ -6,8 +6,8 @@ from fontTools import subset
 from fontTools.merge import Merger
 from fontTools.ttLib.scaleUpem import scale_upem
 from fontTools.varLib import instancer
-here = os.path.dirname(os.path.abspath(__file__))
-for d in ("fonts/ttf", "fonts/webfonts"): os.makedirs(os.path.join(here, d), exist_ok=True)
+here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repository root
+for d in ("fonts/ttf", "fonts/woff", "fonts/webfonts"): os.makedirs(os.path.join(here, d), exist_ok=True)
 WEIGHTS = {"Light": 300, "Regular": 400, "Medium": 500, "SemiBold": 600, "Bold": 700}
 # codepoints that always stay with the Arabic font: Arabic blocks, spaces, joiners, bidi controls, dotted circle
 ARABIC = [(0x20, 0x20), (0xA0, 0xA0), (0x600, 0x6FF), (0x750, 0x77F), (0x8A0, 0x8FF), (0x2000, 0x200F),
@@ -79,5 +79,5 @@ for ufo in sorted(glob.glob(os.path.join(here, "sources", "*.ufo"))):
     f["head"].flags |= 1 << 3
     f.save(ttf)
     for flavor in ("woff", "woff2"):
-        f.flavor = flavor; f.save(os.path.join(here, "fonts/webfonts", name + "." + flavor))
+        f.flavor = flavor; f.save(os.path.join(here, "fonts", "woff" if flavor == "woff" else "webfonts", name + "." + flavor))
     print("built", name)

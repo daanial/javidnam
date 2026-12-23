@@ -1,0 +1,10 @@
+# Javidnam
+Danial Keshani (https://cubexic.com)
+
+# Markazi Text, the design the Arabic is based on
+Borna Izadpanah
+Florian Runge
+Fiona Ross
+
+# Inter, used for the Latin
+The Inter Project Authors (https://github.com/rsms/inter)

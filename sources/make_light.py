@@ -1,6 +1,6 @@
-"""Writes sources/Javidnam-Light.ufo by thinning Regular. Run after changing Regular: python make_light.py"""
+"""Writes sources/Javidnam-Light.ufo by thinning Regular. Run after changing Regular: sh sources/build.sh"""
 import glob, math, os, plistlib, re, shutil
-here = os.path.dirname(os.path.abspath(__file__))
+here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repository root
 SRC, OUT = (os.path.join(here, "sources", f"Javidnam-{w}.ufo") for w in ("Regular", "Light"))
 D, MIN = 18, 30          # units each edge moves inward; never thin a stroke below this (protects tails and joins)
 PT = re.compile(r"<point [^>]*/>")

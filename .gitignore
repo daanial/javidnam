@@ -5,3 +5,4 @@ venv/
 !docs/Javidnam.zip
 .check/
 fontbakery-report.md
+env/

@@ -22,7 +22,7 @@ If you like it, please give the repository a ⭐. It helps others find it.
 
 ## Credits
 Designed by [Danial Keshani](https://danialkeshani.com) with [Cubexic](https://cubexic.com). Published December 2026.
-Based on [Markazi Text](https://github.com/BornaIz/markazitext) by Borna Izadpanah, Florian Runge and Fiona Ross. Latin letters and figures are from [Inter](https://github.com/rsms/inter) (OFL), merged in by `build.py`.
+Based on [Markazi Text](https://github.com/BornaIz/markazitext) by Borna Izadpanah, Florian Runge and Fiona Ross. Latin letters and figures are from [Inter](https://github.com/rsms/inter) (OFL), merged in by `sources/build.py`.
 
 ## Use it on the web
 Copy the files from `fonts/webfonts/` into your project.
@@ -61,13 +61,13 @@ The changes were made with Python scripts and AI assistance, then converted once
 From now on the UFO files are the source.
 
 ## Edit
-`sources/` holds one UFO per weight. Light is generated from Regular by `make_light.py`; run it after changing Regular. Black is kept there but not built or released until it is repaired. UFO is an open format that most font editors can open or import.
+`sources/` holds one UFO per weight. Light is generated from Regular by `sources/make_light.py` on every build. Black is kept there but not built or released until it is repaired. UFO is an open format that most font editors can open or import.
 Letter shapes are the glyphs. Spacing and joining rules are in `features.fea` inside each UFO.
 
 ## Build
     python3 -m venv venv && source venv/bin/activate
     pip install -r requirements.txt
-    python build.py
+    sh sources/build.sh
 
 ## Website
 `docs/` holds the website, served by GitHub Pages from branch `main`, folder `/docs`.
