@@ -2,18 +2,18 @@
 <glyph name="periodcentered.loclCAT.case" format="2">
   <outline>
     <contour>
-      <point x="-206" y="478" type="curve" smooth="yes"/>
-      <point x="-145" y="478"/>
-      <point x="-111" y="512"/>
-      <point x="-111" y="572" type="curve" smooth="yes"/>
-      <point x="-111" y="633"/>
-      <point x="-145" y="666"/>
-      <point x="-206" y="666" type="curve" smooth="yes"/>
-      <point x="-267" y="666"/>
-      <point x="-301" y="633"/>
-      <point x="-301" y="572" type="curve" smooth="yes"/>
-      <point x="-301" y="512"/>
-      <point x="-267" y="478"/>
+      <point x="-206" y="472" type="curve" smooth="yes"/>
+      <point x="-143" y="472"/>
+      <point x="-105" y="511"/>
+      <point x="-105" y="572" type="curve" smooth="yes"/>
+      <point x="-105" y="635"/>
+      <point x="-144" y="672"/>
+      <point x="-206" y="672" type="curve" smooth="yes"/>
+      <point x="-268" y="672"/>
+      <point x="-307" y="635"/>
+      <point x="-307" y="572" type="curve" smooth="yes"/>
+      <point x="-307" y="511"/>
+      <point x="-269" y="472"/>
     </contour>
   </outline>
 </glyph>

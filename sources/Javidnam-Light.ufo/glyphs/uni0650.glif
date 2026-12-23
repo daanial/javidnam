@@ -7,7 +7,7 @@
       <point x="122" y="8" type="line"/>
       <point x="109" y="-101" type="line"/>
       <point x="501" y="0" type="line"/>
-      <point x="511" y="99" type="line"/>
+      <point x="511" y="99" type="line" smooth="yes"/>
     </contour>
   </outline>
 </glyph>

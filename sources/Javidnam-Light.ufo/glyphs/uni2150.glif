@@ -1,59 +1,58 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni2150" format="2">
-  <advance width="1091"/>
+  <advance width="1103"/>
   <unicode hex="2150"/>
   <outline>
     <contour>
-      <point x="149" y="-2" type="line"/>
-      <point x="176" y="9" type="line"/>
-      <point x="151" y="-9" type="line"/>
-      <point x="194" y="-2"/>
-      <point x="236" y="-1"/>
-      <point x="267" y="12" type="curve"/>
-      <point x="268" y="12" type="line"/>
-      <point x="882" y="982" type="line"/>
-      <point x="906" y="999" type="line"/>
-      <point x="862" y="992"/>
-      <point x="821" y="991"/>
-      <point x="790" y="978" type="curve"/>
-      <point x="789" y="978" type="line"/>
+      <point x="160" y="-5" type="line"/>
+      <point x="172" y="3" type="line"/>
+      <point x="157" y="-9" type="line"/>
+      <point x="196" y="-12"/>
+      <point x="246" y="2"/>
+      <point x="283" y="8" type="curve"/>
+      <point x="278" y="8" type="line"/>
+      <point x="898" y="988" type="line"/>
+      <point x="912" y="999" type="line"/>
+      <point x="872" y="1002"/>
+      <point x="823" y="988"/>
+      <point x="786" y="982" type="curve"/>
+      <point x="791" y="982" type="line"/>
     </contour>
     <contour>
-      <point x="757" y="14" type="line"/>
-      <point x="865" y="14" type="line"/>
-      <point x="1073" y="438" type="line"/>
-      <point x="1077" y="480" type="line"/>
-      <point x="721" y="480" type="line"/>
+      <point x="751" y="2" type="line"/>
+      <point x="875" y="8" type="line"/>
+      <point x="1085" y="436" type="line"/>
+      <point x="1095" y="491" type="line"/>
+      <point x="721" y="486" type="line"/>
       <point x="721" y="493" type="line"/>
-      <point x="706" y="441"/>
-      <point x="702" y="393"/>
-      <point x="703" y="342" type="curve"/>
-      <point x="704" y="354" type="line"/>
-      <point x="730" y="354" type="line"/>
-      <point x="781" y="442" type="line"/>
-      <point x="991" y="442" type="line"/>
-      <point x="752" y="9" type="line"/>
-      <point x="750" y="-1" type="line"/>
+      <point x="708" y="444"/>
+      <point x="698" y="390"/>
+      <point x="701" y="341" type="curve"/>
+      <point x="703" y="345" type="line"/>
+      <point x="741" y="345" type="line"/>
+      <point x="790" y="436" type="line"/>
+      <point x="987" y="436" type="line"/>
+      <point x="759" y="9" type="line"/>
+      <point x="751" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="53" y="510" type="line"/>
-      <point x="331" y="510" type="line"/>
-      <point x="332" y="529" type="line"/>
-      <point x="241" y="540" type="line"/>
-      <point x="241" y="982" type="line"/>
-      <point x="221" y="982" type="line"/>
-      <point x="221" y="982" type="line"/>
-      <point x="158" y="978"/>
-      <point x="92" y="959"/>
-      <point x="34" y="938" type="curve"/>
-      <point x="46" y="938" type="line"/>
-      <point x="47" y="918" type="line"/>
-      <point x="148" y="907" type="line"/>
-      <point x="148" y="544" type="line"/>
-      <point x="102" y="536"/>
-      <point x="70" y="531"/>
-      <point x="45" y="532" type="curve"/>
-      <point x="56" y="531" type="line"/>
+      <point x="48" y="499" type="line"/>
+      <point x="346" y="499" type="line"/>
+      <point x="350" y="539" type="line"/>
+      <point x="256" y="548" type="line"/>
+      <point x="253" y="988" type="line"/>
+      <point x="227" y="988" type="line"/>
+      <point x="169" y="982"/>
+      <point x="90" y="968"/>
+      <point x="37" y="946" type="curve"/>
+      <point x="41" y="945" type="line"/>
+      <point x="43" y="908" type="line"/>
+      <point x="148" y="902" type="line"/>
+      <point x="146" y="550" type="line"/>
+      <point x="102" y="543"/>
+      <point x="79" y="547"/>
+      <point x="48" y="541" type="curve"/>
+      <point x="52" y="538" type="line"/>
       <point x="53" y="495" type="line"/>
     </contour>
   </outline>

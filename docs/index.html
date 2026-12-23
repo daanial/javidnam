@@ -8,7 +8,7 @@
 <meta property="og:title" content="جاویدنام | Javidnam"><meta property="og:image" content="https://daanial.github.io/javidnam/tulips.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="جاویدنام، فونت (قلم) فارسی و عربی رایگان برای وب، اپلیکیشن موبایل و چاپ در پنج وزن، کار دانیال کشانی. Javidnam, a free Persian and Arabic font for web, mobile apps and print in five weights by Danial Keshani.">
 <style>
-@font-face{font-family:Javidnam;src:url(fonts/Javidnam-Light.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Javidnam;src:url(fonts/Javidnam-Light.woff2?v=2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:Javidnam;src:url(fonts/Javidnam-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Javidnam;src:url(fonts/Javidnam-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:Javidnam;src:url(fonts/Javidnam-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -51,6 +51,15 @@ header+section{border-top:2px solid var(--red)}
 h2,.demo h4{color:var(--red)}
 button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 ::selection{background:var(--red);color:#fff}
+.light{font-weight:300}
+.screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem;margin-top:2rem}
+.card{background:#fffdf8;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem}
+.card.dark{background:var(--ink);color:#ece7da;border-color:var(--ink)}
+.card b{display:block;font-weight:600;font-size:18px}
+.card p{margin:.5rem 0;font-size:16px;line-height:1.9}
+.card ul{list-style:none;margin:0;padding:0;font-size:15px}
+.card li{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
+.card small{display:block;font-size:13px;opacity:.75}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Javidnam", "alternateName": ["جاویدنام", "فونت جاویدنام", "Javidnam font"], "genre": "Typeface", "url": "https://daanial.github.io/javidnam/", "image": "https://daanial.github.io/javidnam/tulips.jpg", "description": "جاویدنام، فونت (قلم) فارسی و عربی رایگان برای وب، اپلیکیشن موبایل و چاپ در پنج وزن، کار دانیال کشانی. Javidnam, a free Persian and Arabic font for web, mobile apps and print in five weights by Danial Keshani.", "inLanguage": ["fa", "ar", "ckb"], "datePublished": "2026-12", "license": "https://openfontlicense.org", "isAccessibleForFree": true, "isBasedOn": "https://fonts.google.com/specimen/Markazi+Text", "author": {"@type": "Person", "name": "Danial Keshani", "alternateName": "دانیال کشانی", "url": "https://danialkeshani.com"}, "publisher": {"@type": "Organization", "name": "Cubexic", "alternateName": "کیوبکس", "url": "https://cubexic.com"}}</script>
 </head>
@@ -67,6 +76,33 @@ button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#f
 <div class="w" role="group" aria-label="وزن قلم"><button data-w="300">نازک</button><button data-w="400">معمولی</button><button data-w="500">متوسط</button><button data-w="600" aria-pressed="true">نیمه‌سیاه</button><button data-w="700">سیاه</button></div>
 <textarea class="type" rows="1" aria-label="متن نمونه" placeholder="اینجا بنویسید…" spellcheck="false"></textarea>
 <p class="en" lang="en">Type in the box to try the font. Nothing you type leaves your browser.</p>
+</section>
+<section class="light">
+<h2>نازک، برای صفحه‌نمایش‌های کوچک</h2>
+<p>وزن نازک (۳۰۰) برای خواندن متن‌های ریز روی صفحه‌نمایش‌های دیجیتال بهینه شده است: موبایل، ساعت هوشمند، منوها، پیام‌ها و متن‌های بلند در اپلیکیشن.</p>
+<p class="en" lang="en">Light (300) is optimized for smaller screens and small text on digital displays: phones, menus, messages and longer reading in apps.</p>
+<div class="screens">
+<article class="card">
+<b>خواندن در راه</b>
+<p>صبح که قطار راه می‌افتد، بیشتر مسافران سر در گوشی دارند. یکی خبر می‌خواند، دیگری پیام دوستش را و سومی چند صفحه از کتابی که دیشب نیمه‌کاره ماند. حرف خوب آن است که چشم را خسته نکند و خواننده را تا پایان سطر همراه خود ببرد.</p>
+<small>متن ۱۶ پیکسل</small>
+</article>
+<article class="card">
+<b>تنظیمات</b>
+<ul>
+<li><span>زبان برنامه</span><span>فارسی</span></li>
+<li><span>اندازهٔ متن</span><span>۱۵</span></li>
+<li><span>اعلان‌ها</span><span>روشن</span></li>
+<li><span>آخرین همگام‌سازی</span><span>۱۲:۴۵</span></li>
+</ul>
+<small>فهرست ۱۵ پیکسل، توضیح ۱۳ پیکسل</small>
+</article>
+<article class="card dark">
+<b>حالت شب</b>
+<p>پروانه جان، امشب دیرتر می‌رسم. اگر کتابخانه هنوز باز بود، همان دیوان حافظ را برایت می‌گیرم. چراغ ایوان را روشن بگذار و چای را دم کن.</p>
+<small>پیام، متن ۱۶ پیکسل</small>
+</article>
+</div>
 </section>
 <section class="demo">
 <small>وزن ۷۰۰، تیتر بزرگ</small>

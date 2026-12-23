@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="seven.numr" format="2">
-  <advance width="400"/>
+  <advance width="412"/>
   <outline>
     <contour>
-      <point x="66" y="510" type="line"/>
-      <point x="174" y="510" type="line"/>
-      <point x="382" y="934" type="line"/>
-      <point x="386" y="976" type="line"/>
-      <point x="30" y="976" type="line"/>
+      <point x="60" y="498" type="line"/>
+      <point x="184" y="504" type="line"/>
+      <point x="394" y="932" type="line"/>
+      <point x="404" y="987" type="line"/>
+      <point x="30" y="982" type="line"/>
       <point x="30" y="989" type="line"/>
-      <point x="15" y="937"/>
-      <point x="11" y="889"/>
-      <point x="12" y="838" type="curve"/>
-      <point x="13" y="850" type="line"/>
-      <point x="39" y="850" type="line"/>
-      <point x="90" y="938" type="line"/>
-      <point x="300" y="938" type="line"/>
-      <point x="61" y="505" type="line"/>
-      <point x="59" y="495" type="line"/>
+      <point x="17" y="940"/>
+      <point x="7" y="886"/>
+      <point x="10" y="837" type="curve"/>
+      <point x="12" y="841" type="line"/>
+      <point x="50" y="841" type="line"/>
+      <point x="99" y="932" type="line"/>
+      <point x="296" y="932" type="line"/>
+      <point x="68" y="505" type="line"/>
+      <point x="60" y="496" type="line"/>
     </contour>
   </outline>
 </glyph>

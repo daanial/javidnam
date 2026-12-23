@@ -32,7 +32,9 @@ Copy the files from `fonts/webfonts/` into your project.
 @font-face{font-family:Javidnam;src:url(Javidnam-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 body{font-family:Javidnam,sans-serif}
 ```
-Weights: Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700.
+Weights: Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700. Light is optimized for smaller screens and small text on digital displays.
+
+وزن نازک برای صفحه‌نمایش‌های کوچک و متن‌های ریز دیجیتال بهینه شده است.
 
 ## Use it in a mobile app
 Take the files from `fonts/ttf/`.

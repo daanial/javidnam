@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="bracketright" format="2">
-  <advance width="457"/>
+  <advance width="469"/>
   <unicode hex="005D"/>
   <outline>
     <contour>
-      <point x="353" y="1219" type="line"/>
-      <point x="32" y="1219" type="line"/>
-      <point x="28" y="1181" type="line"/>
-      <point x="241" y="1156" type="line"/>
-      <point x="241" y="-139" type="line"/>
-      <point x="28" y="-164" type="line"/>
-      <point x="32" y="-202" type="line"/>
-      <point x="353" y="-202" type="line"/>
+      <point x="365" y="1225" type="line"/>
+      <point x="32" y="1225" type="line"/>
+      <point x="28" y="1176" type="line"/>
+      <point x="241" y="1151" type="line"/>
+      <point x="241" y="-134" type="line"/>
+      <point x="28" y="-159" type="line"/>
+      <point x="32" y="-208" type="line"/>
+      <point x="365" y="-208" type="line"/>
     </contour>
   </outline>
 </glyph>

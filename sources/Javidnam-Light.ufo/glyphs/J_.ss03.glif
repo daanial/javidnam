@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="J.ss03" format="2">
-  <advance width="453"/>
+  <advance width="465"/>
   <outline>
     <contour>
-      <point x="409" y="976" type="line"/>
-      <point x="38" y="976" type="line"/>
-      <point x="34" y="936" type="line"/>
-      <point x="173" y="910" type="line"/>
+      <point x="423" y="982" type="line"/>
+      <point x="38" y="982" type="line"/>
+      <point x="34" y="931" type="line"/>
+      <point x="173" y="905" type="line"/>
       <point x="173" y="150" type="line" smooth="yes"/>
-      <point x="173" y="-15"/>
-      <point x="147" y="-120"/>
-      <point x="86" y="-194" type="curve" smooth="yes"/>
-      <point x="66" y="-218" type="line"/>
-      <point x="103" y="-245" type="line"/>
-      <point x="103" y="-245" type="line"/>
-      <point x="196" y="-207"/>
-      <point x="264" y="-131"/>
-      <point x="291" y="-35" type="curve" smooth="yes"/>
-      <point x="304" y="14"/>
-      <point x="311" y="87"/>
-      <point x="311" y="185" type="curve" smooth="yes"/>
-      <point x="311" y="903" type="line"/>
-      <point x="361" y="916"/>
-      <point x="391" y="927"/>
-      <point x="416" y="938" type="curve" smooth="yes"/>
-      <point x="409" y="935" type="line"/>
-      <point x="431" y="990" type="line"/>
+      <point x="173" y="-14"/>
+      <point x="149" y="-116"/>
+      <point x="87" y="-190" type="curve" smooth="yes"/>
+      <point x="63" y="-219" type="line"/>
+      <point x="110" y="-254" type="line"/>
+      <point x="105" y="-254" type="line"/>
+      <point x="203" y="-213"/>
+      <point x="276" y="-133"/>
+      <point x="302" y="-37" type="curve" smooth="yes"/>
+      <point x="316" y="12"/>
+      <point x="323" y="87"/>
+      <point x="323" y="185" type="curve" smooth="yes"/>
+      <point x="323" y="898" type="line"/>
+      <point x="374" y="912"/>
+      <point x="395" y="919"/>
+      <point x="425" y="933" type="curve"/>
+      <point x="421" y="931" type="line"/>
+      <point x="431" y="991" type="line"/>
     </contour>
   </outline>
 </glyph>
