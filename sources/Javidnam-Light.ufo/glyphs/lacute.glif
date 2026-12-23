@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lacute" format="2">
+  <advance width="459"/>
+  <unicode hex="013A"/>
+  <outline>
+    <contour>
+      <point x="51" y="14" type="line"/>
+      <point x="409" y="14" type="line"/>
+      <point x="413" y="51" type="line"/>
+      <point x="295" y="77" type="line"/>
+      <point x="295" y="1102" type="line"/>
+      <point x="250" y="1102" type="line"/>
+      <point x="250" y="1102" type="line"/>
+      <point x="171" y="1099"/>
+      <point x="102" y="1087"/>
+      <point x="41" y="1065" type="curve"/>
+      <point x="49" y="1068" type="line"/>
+      <point x="46" y="1046" type="line"/>
+      <point x="165" y="999" type="line"/>
+      <point x="165" y="84" type="line"/>
+      <point x="113" y="70"/>
+      <point x="78" y="60"/>
+      <point x="49" y="48" type="curve"/>
+      <point x="56" y="51" type="line"/>
+      <point x="51" y="-1" type="line"/>
+    </contour>
+    <contour>
+      <point x="58" y="1189" type="line"/>
+      <point x="412" y="1315" type="line"/>
+      <point x="414" y="1327" type="line"/>
+      <point x="422" y="1326" type="line"/>
+      <point x="386" y="1360"/>
+      <point x="346" y="1387"/>
+      <point x="301" y="1405" type="curve"/>
+      <point x="300" y="1405" type="line"/>
+      <point x="32" y="1227" type="line"/>
+      <point x="66" y="1184" type="line"/>
+    </contour>
+  </outline>
+</glyph>

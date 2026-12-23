@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb.case" format="2">
+  <outline>
+    <contour>
+      <point x="-149" y="1094" type="line"/>
+      <point x="202" y="1219" type="line"/>
+      <point x="203" y="1234" type="line"/>
+      <point x="208" y="1229" type="line" smooth="yes"/>
+      <point x="175" y="1264"/>
+      <point x="135" y="1291"/>
+      <point x="91" y="1309" type="curve"/>
+      <point x="90" y="1309" type="line"/>
+      <point x="-178" y="1131" type="line"/>
+      <point x="-142" y="1086" type="line"/>
+    </contour>
+  </outline>
+</glyph>

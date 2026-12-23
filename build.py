@@ -8,7 +8,7 @@ from fontTools.ttLib.scaleUpem import scale_upem
 from fontTools.varLib import instancer
 here = os.path.dirname(os.path.abspath(__file__))
 for d in ("fonts/ttf", "fonts/webfonts"): os.makedirs(os.path.join(here, d), exist_ok=True)
-WEIGHTS = {"Regular": 400, "Medium": 500, "SemiBold": 600, "Bold": 700}
+WEIGHTS = {"Light": 300, "Regular": 400, "Medium": 500, "SemiBold": 600, "Bold": 700}
 # codepoints that always stay with the Arabic font: Arabic blocks, spaces, joiners, bidi controls, dotted circle
 ARABIC = [(0x20, 0x20), (0xA0, 0xA0), (0x600, 0x6FF), (0x750, 0x77F), (0x8A0, 0x8FF), (0x2000, 0x200F),
           (0x2028, 0x202F), (0x2060, 0x206F), (0x25CC, 0x25CC), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF)]
