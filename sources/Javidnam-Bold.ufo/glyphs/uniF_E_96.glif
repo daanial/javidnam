@@ -40,10 +40,10 @@
       <point x="1438" y="328"/>
       <point x="1436" y="364" type="curve"/>
       <point x="1431" y="437"/>
-      <point x="1424" y="519"/>
-      <point x="1413" y="602" type="curve"/>
-      <point x="1411" y="624" type="line"/>
-      <point x="1228" y="613" type="line"/>
+      <point x="1424" y="632"/>
+      <point x="1413" y="715" type="curve"/>
+      <point x="1411" y="737" type="line"/>
+      <point x="1228" y="554" type="line"/>
       <point x="1254" y="303" type="line"/>
       <point x="1255" y="290"/>
       <point x="1255" y="282"/>

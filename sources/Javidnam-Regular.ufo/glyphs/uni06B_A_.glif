@@ -24,10 +24,10 @@
       <point x="1065" y="223"/>
       <point x="1025" y="343" type="curve"/>
       <point x="1004" y="402"/>
-      <point x="979" y="472"/>
-      <point x="950" y="553" type="curve"/>
-      <point x="949" y="555" type="line"/>
-      <point x="817" y="543" type="line"/>
+      <point x="979" y="552"/>
+      <point x="950" y="633" type="curve"/>
+      <point x="949" y="635" type="line"/>
+      <point x="817" y="503" type="line"/>
       <point x="896" y="334" type="line"/>
       <point x="948" y="196"/>
       <point x="986" y="74"/>

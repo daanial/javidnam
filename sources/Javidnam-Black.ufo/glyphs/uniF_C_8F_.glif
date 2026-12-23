@@ -16,10 +16,10 @@
       <point x="1680" y="362"/>
       <point x="1671" y="403" type="curve" smooth="yes"/>
       <point x="1655" y="484"/>
-      <point x="1638" y="556"/>
-      <point x="1621" y="620" type="curve" smooth="yes"/>
-      <point x="1614" y="645" type="line"/>
-      <point x="1406" y="633" type="line"/>
+      <point x="1638" y="685"/>
+      <point x="1621" y="749" type="curve" smooth="yes"/>
+      <point x="1614" y="774" type="line"/>
+      <point x="1406" y="566" type="line"/>
       <point x="1457" y="320" type="line" smooth="yes"/>
       <point x="1460" y="306"/>
       <point x="1461" y="294"/>

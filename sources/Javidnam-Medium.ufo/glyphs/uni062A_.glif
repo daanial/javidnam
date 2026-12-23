@@ -29,12 +29,12 @@
       <point x="1422" y="180"/>
       <point x="1427" y="228" type="curve"/>
       <point x="1439" y="334"/>
-      <point x="1412" y="465"/>
-      <point x="1373" y="586" type="curve"/>
-      <point x="1372" y="589" type="line"/>
-      <point x="1222" y="578" type="line"/>
-      <point x="1225" y="570" type="line"/>
-      <point x="1242" y="511"/>
+      <point x="1412" y="555"/>
+      <point x="1373" y="676" type="curve"/>
+      <point x="1372" y="679" type="line"/>
+      <point x="1222" y="532" type="line"/>
+      <point x="1225" y="524" type="line"/>
+      <point x="1242" y="465"/>
       <point x="1257" y="453"/>
       <point x="1272" y="394" type="curve"/>
       <point x="1286" y="336"/>

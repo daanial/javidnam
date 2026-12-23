@@ -37,10 +37,10 @@
       <point x="1551" y="284" type="curve"/>
       <point x="1468" y="284" type="line"/>
       <point x="1470" y="377"/>
-      <point x="1458" y="496"/>
-      <point x="1443" y="614" type="curve"/>
-      <point x="1439" y="646" type="line"/>
-      <point x="1227" y="634" type="line"/>
+      <point x="1458" y="628"/>
+      <point x="1443" y="746" type="curve"/>
+      <point x="1439" y="778" type="line"/>
+      <point x="1227" y="566" type="line"/>
       <point x="1254" y="317" type="line"/>
       <point x="1255" y="307"/>
       <point x="1255" y="299"/>

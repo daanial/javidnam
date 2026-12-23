@@ -64,12 +64,12 @@
       <point x="1581" y="152"/>
       <point x="1586" y="209" type="curve" smooth="yes"/>
       <point x="1598" y="314"/>
-      <point x="1580" y="439"/>
-      <point x="1533" y="586" type="curve" smooth="yes"/>
-      <point x="1532" y="589" type="line"/>
-      <point x="1382" y="578" type="line"/>
-      <point x="1385" y="570" type="line"/>
-      <point x="1424" y="433"/>
+      <point x="1580" y="529"/>
+      <point x="1533" y="676" type="curve" smooth="yes"/>
+      <point x="1532" y="679" type="line"/>
+      <point x="1382" y="532" type="line"/>
+      <point x="1385" y="524" type="line"/>
+      <point x="1424" y="387"/>
       <point x="1448" y="312"/>
       <point x="1455" y="251" type="curve" smooth="yes"/>
       <point x="1458" y="223"/>

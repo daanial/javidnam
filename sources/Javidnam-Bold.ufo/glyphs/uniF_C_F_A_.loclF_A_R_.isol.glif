@@ -126,8 +126,8 @@
       <point x="1329" y="51"/>
       <point x="1310" y="30"/>
       <point x="1273" y="27" type="curve"/>
-      <point x="1136" y="262" type="line"/>
-      <point x="759" y="262" type="line"/>
+      <point x="1136" y="507" type="line"/>
+      <point x="759" y="130" type="line"/>
       <point x="676" y="46" type="line"/>
     </contour>
     <contour>

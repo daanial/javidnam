@@ -53,8 +53,8 @@
       <point x="2023" y="269"/>
       <point x="2018" y="282"/>
       <point x="2018" y="305" type="curve" smooth="yes"/>
-      <point x="2015" y="587" type="line"/>
-      <point x="1835" y="587" type="line"/>
+      <point x="2015" y="704" type="line"/>
+      <point x="1835" y="524" type="line"/>
       <point x="1833" y="309" type="line" smooth="yes"/>
       <point x="1833" y="285"/>
       <point x="1829" y="271"/>

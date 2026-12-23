@@ -24,8 +24,8 @@
       <point x="602" y="439"/>
       <point x="508" y="353"/>
       <point x="418" y="248" type="curve"/>
-      <point x="320" y="546" type="line"/>
-      <point x="186" y="536" type="line"/>
+      <point x="320" y="628" type="line"/>
+      <point x="186" y="494" type="line"/>
       <point x="305" y="215" type="line" smooth="yes"/>
       <point x="314" y="190"/>
       <point x="317" y="175"/>

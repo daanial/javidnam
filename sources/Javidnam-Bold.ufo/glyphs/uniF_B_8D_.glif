@@ -63,10 +63,10 @@
       <point x="248" y="961"/>
       <point x="247" y="975"/>
       <point x="246" y="990" type="curve" smooth="yes"/>
-      <point x="232" y="1165" type="line"/>
-      <point x="86" y="1158" type="line"/>
-      <point x="90" y="1125" type="line" smooth="yes"/>
-      <point x="94" y="1099"/>
+      <point x="232" y="1254" type="line"/>
+      <point x="86" y="1112" type="line"/>
+      <point x="90" y="1079" type="line" smooth="yes"/>
+      <point x="94" y="1053"/>
       <point x="103" y="1026"/>
       <point x="114" y="942" type="curve" smooth="yes"/>
       <point x="120" y="893"/>

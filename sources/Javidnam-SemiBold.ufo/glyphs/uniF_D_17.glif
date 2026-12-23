@@ -49,8 +49,8 @@
       <point x="1992" y="244"/>
       <point x="1984" y="264"/>
       <point x="1983" y="296" type="curve" smooth="yes"/>
-      <point x="1980" y="555" type="line"/>
-      <point x="1828" y="555" type="line"/>
+      <point x="1980" y="654" type="line"/>
+      <point x="1828" y="502" type="line"/>
       <point x="1826" y="296" type="line" smooth="yes"/>
       <point x="1826" y="265"/>
       <point x="1819" y="245"/>

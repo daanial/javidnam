@@ -4,9 +4,9 @@
   <unicode hex="FBA8"/>
   <outline>
     <contour>
-      <point x="468" y="260" type="line"/>
-      <point x="469" y="255" type="line" smooth="yes"/>
-      <point x="477" y="219"/>
+      <point x="468" y="213" type="line"/>
+      <point x="469" y="208" type="line" smooth="yes"/>
+      <point x="477" y="172"/>
       <point x="480" y="189"/>
       <point x="480" y="164" type="curve" smooth="yes"/>
       <point x="480" y="90"/>
@@ -41,9 +41,9 @@
       <point x="559" y="-66"/>
       <point x="596" y="4" type="curve" smooth="yes"/>
       <point x="631" y="67"/>
-      <point x="635" y="160"/>
-      <point x="605" y="258" type="curve"/>
-      <point x="604" y="260" type="line"/>
+      <point x="635" y="248"/>
+      <point x="605" y="346" type="curve"/>
+      <point x="604" y="348" type="line"/>
     </contour>
     <contour>
       <point x="320" y="-319" type="curve" smooth="yes"/>
