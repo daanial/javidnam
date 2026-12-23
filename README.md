@@ -48,7 +48,7 @@ The OFL allows you to ship the fonts inside your app. Include `OFL.txt` with it.
 
 ## What differs from Markazi Text
 - Upright Arabic skeleton
-- New drawings for ر ز ژ, isolated ه, and initial ح خ ج چ, plus a new tail on و
+- New drawings for ر ز ژ, isolated and medial ه, and initial ح خ ج چ, plus a new tail on و
 - ن with a wider bowl and its dot set inside it, and a new head for isolated ی
 - Tapered, pen-like endings on ن ی ل س ش ص ض ق ب پ ت ث ف ک گ, and thinned tails on ح ج چ خ ع غ
 - ح ج چ خ sit 5% closer to the letter before them, and their beak ends in a fine hook
@@ -56,7 +56,9 @@ The OFL allows you to ship the fonts inside your app. Include `OFL.txt` with it.
 - A top stroke on ک گ that flows into the leg in one curve
 - Short forms of ر ز ژ و that appear before letters they would collide with
 - Measured spacing after ر ز ژ و د ذ ا آ لا
-- Sharper teeth on س ش, longer and sharper tails on ر ز و, and a pointed end on د ذ
+- Teeth on س ش and ب ت ن ی drawn as pen strokes: a nib cut on top, round cups between them, and a crisp point underneath
+- Unjoined neighbours never touch: a minimum gap is measured for each pair of letters
+- Longer and sharper tails on ر ز و, and a pointed end on د ذ
 - Heavier weights, and vowel marks combined with shadda that attach correctly
 
 The changes were made with Python scripts and AI assistance, then converted once to the UFO files here.
