@@ -1322,6 +1322,8 @@
     <string>uni0623.glif</string>
     <key>uni0624</key>
     <string>uni0624.glif</string>
+    <key>uni0624.short</key>
+    <string>uni0624.short.glif</string>
     <key>uni0625</key>
     <string>uni0625.glif</string>
     <key>uni0626</key>
@@ -2284,6 +2286,8 @@
     <string>uniF_E_84.glif</string>
     <key>uniFE86</key>
     <string>uniF_E_86.glif</string>
+    <key>uniFE86.short</key>
+    <string>uniF_E_86.short.glif</string>
     <key>uniFE88</key>
     <string>uniF_E_88.glif</string>
     <key>uniFE8A</key>
