@@ -73,6 +73,14 @@ button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#f
 .card ul{list-style:none;margin:0;padding:0;font-size:15px}
 .card li{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
 .card small{display:block;font-size:13px;opacity:.75}
+.use h3{font-size:1.4rem;font-weight:600;line-height:1.6;margin:2.5rem 0 .3rem}
+.use p{margin:.4rem 0;max-width:36em}
+.use .en{margin:.4rem auto .4rem 0}
+.code{direction:ltr;text-align:left;background:var(--ink);color:#ece7da;border-radius:6px;margin:1rem 0 0;padding:.6rem}
+.code pre{margin:0;padding:.6rem;overflow-x:auto;font:400 .95rem/1.7 ui-monospace,Menlo,Consolas,monospace}
+.code pre:focus-visible,.code button:focus-visible{outline:2px solid #ece7da;outline-offset:2px}
+.code button{display:block;margin-left:auto;border-color:#6b645a;font-size:1rem}
+.use code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Javidnam", "alternateName": ["جاویدنام", "فونت جاویدنام", "Javidnam font"], "genre": "Typeface", "url": "https://daanial.github.io/javidnam/", "image": "https://daanial.github.io/javidnam/tulips.jpg", "description": "جاویدنام، فونت (قلم) فارسی و عربی رایگان برای وب، اپلیکیشن موبایل و چاپ در پنج وزن، کار دانیال کشانی. Javidnam, a free Persian and Arabic font for web, mobile apps and print in five weights by Danial Keshani.", "inLanguage": ["fa", "ar", "ckb"], "datePublished": "2026-12", "license": "https://openfontlicense.org", "isAccessibleForFree": true, "isBasedOn": "https://fonts.google.com/specimen/Markazi+Text", "author": {"@type": "Person", "name": "Danial Keshani", "alternateName": "دانیال کشانی", "url": "https://danialkeshani.com"}, "publisher": {"@type": "Organization", "name": "Cubexic", "alternateName": "کیوبکس", "url": "https://cubexic.com"}}</script>
 </head>
@@ -171,6 +179,47 @@ button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#f
 <p class="en" lang="en">A Persian, Arabic and Kurdish typeface for web, mobile and headlines in five weights, rooted in naskh. It is based on Markazi Text by Borna Izadpanah, Florian Runge and Fiona Ross, and is free to use under the SIL Open Font License.</p>
 <p><a class="get" href="Javidnam.zip" download>دریافت قلم</a></p>
 </section>
+<section class="use" id="use">
+<h2>راهنمای استفاده در وب</h2>
+<p>برای افزودن جاویدنام به وب‌سایت، نه دانلود لازم است و نه ثبت‌نام. فایل‌ها از شبکهٔ رایگان jsDelivr بارگذاری می‌شوند.</p>
+<p class="en" lang="en">How to use Javidnam on your website. No download or sign-up needed: the files load from the free jsDelivr CDN.</p>
+
+<h3>۱. افزودن پیوند به صفحه</h3>
+<p>این خط را در بخش <code>&lt;head&gt;</code> صفحهٔ HTML بگذارید.</p>
+<p class="en" lang="en"><b>1. Add the link.</b> Put this line inside the <code>&lt;head&gt;</code> of your HTML page.</p>
+<div class="code"><button type="button" class="copy" lang="fa">کپی · Copy</button><pre tabindex="0" lang="en"><code>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/daanial/javidnam@1.0.6/javidnam.css"&gt;</code></pre></div>
+
+<h3>۲. به‌کار بردن قلم در CSS</h3>
+<p>نام قلم را در CSS بنویسید. برای متن، وزن ۴۰۰ با اندازهٔ ۱۶ پیکسل یا بیشتر و فاصلهٔ سطر ۱٫۸ مناسب است.</p>
+<p class="en" lang="en"><b>2. Use the font in your CSS.</b> For body text, use weight 400 at 16px or more with a line height of about 1.8.</p>
+<div class="code"><button type="button" class="copy" lang="fa">کپی · Copy</button><pre tabindex="0" lang="en"><code>body {
+  font-family: Javidnam, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+}</code></pre></div>
+
+<h3>۳. زبان و جهت متن</h3>
+<p>برای صفحهٔ فارسی، زبان و جهت راست‌به‌چپ را در برچسب <code>&lt;html&gt;</code> مشخص کنید. در متن فارسی از <code>letter-spacing</code> استفاده نکنید، چون پیوند حروف را از هم جدا می‌کند.</p>
+<p class="en" lang="en"><b>3. Set the language and direction.</b> For a Persian page, set both on the <code>&lt;html&gt;</code> tag. Do not use <code>letter-spacing</code> on Persian text, because it breaks the joins between letters.</p>
+<div class="code"><button type="button" class="copy" lang="fa">کپی · Copy</button><pre tabindex="0" lang="en"><code>&lt;html lang="fa" dir="rtl"&gt;</code></pre></div>
+
+<h3>وزن‌ها</h3>
+<p>نازک ۳۰۰ · معمولی ۴۰۰ · متوسط ۵۰۰ · نیمه‌پررنگ ۶۰۰ · پررنگ ۷۰۰<br>مرورگر فقط وزن‌هایی را بارگذاری می‌کند که در صفحه به کار رفته‌اند.</p>
+<p class="en" lang="en"><b>Weights:</b> Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700. The browser downloads only the weights your page uses.</p>
+
+<h3>اپلیکیشن موبایل</h3>
+<p>در اپلیکیشن، به‌جای پیوند بالا فایل‌های قلم را درون برنامه بگذارید. <a href="Javidnam.zip" download>دانلود فایل‌ها</a> · <a href="https://github.com/daanial/javidnam#use-it-in-a-mobile-app">راهنمای iOS، اندروید، Flutter و React Native</a></p>
+<p class="en" lang="en"><b>Mobile apps:</b> bundle the font files inside the app instead of using the link above. <a href="Javidnam.zip" download>Download the files</a> or read the <a href="https://github.com/daanial/javidnam#use-it-in-a-mobile-app">guide for iOS, Android, Flutter and React Native</a>.</p>
+</section>
 <section lang="ar" dir="rtl">
 <h2>خط جاويدنام: خط عربي مجاني</h2>
 <p>جاويدنام خط عربي وفارسي وكردي مجاني ومفتوح المصدر، مستوحى من خط النسخ، ومتوفر بخمسة أوزان: خفيف، عادي، متوسط، شبه عريض، وعريض. صُمّم للمواقع وتطبيقات الهواتف (أندرويد وiOS) والعناوين والملصقات وأغلفة الكتب، ويمكن تحميله واستخدامه مجاناً في المشاريع الشخصية والتجارية.</p>
@@ -197,7 +246,8 @@ button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#f
 <footer lang="en">SIL Open Font License 1.1. Made with scripts and AI assistance, corrected by eye.</footer>
 </main>
 <script>
-const t=document.querySelector('.type'),b=[...document.querySelectorAll('button')];
+const t=document.querySelector('.type'),b=[...document.querySelectorAll('button[data-w]')];
 b.forEach(x=>{x.setAttribute('aria-pressed',x.dataset.w==='600');x.onclick=()=>{t.style.fontWeight=x.dataset.w;b.forEach(y=>y.setAttribute('aria-pressed',y===x))}});
+document.querySelectorAll('.copy').forEach(x=>{x.setAttribute('aria-live','polite');x.onclick=async()=>{const p=x.nextElementSibling;try{await navigator.clipboard.writeText(p.textContent);x.textContent='کپی شد · Copied'}catch{getSelection().selectAllChildren(p);x.textContent='انتخاب شد · Selected'}setTimeout(()=>x.textContent='کپی · Copy',2000)}});
 </script>
 </body></html>
