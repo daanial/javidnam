@@ -25,7 +25,15 @@ Designed by [Danial Keshani](https://danialkeshani.com) with [Cubexic](https://c
 Based on [Markazi Text](https://github.com/BornaIz/markazitext) by Borna Izadpanah, Florian Runge and Fiona Ross. Latin letters and figures are from [Inter](https://github.com/rsms/inter) (OFL), merged in by `sources/build.py`.
 
 ## Use it on the web
-Copy the files from `fonts/webfonts/` into your project.
+Add one line to your page. The files come from the free jsDelivr CDN, and the version number keeps the letters from changing under you.
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/daanial/javidnam@1.0.6/javidnam.css">
+```
+
+Then use `font-family: Javidnam, sans-serif`. The browser downloads only the weights your page uses.
+
+Or host it yourself: copy the files from `fonts/webfonts/` into your project.
 
 ```css
 @font-face{font-family:Javidnam;src:url(Javidnam-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
